@@ -3,7 +3,7 @@
 # DESCRIPTION: Covers Amazon Retail, AWS (Cloud/S3/CloudFront), Amazon AI
 #              (Bedrock/Q/Nova/Kiro), Prime Video, Twitch, Audible/Kindle,
 #              Alexa/Ring, Subsidiaries (IMDb/Goodreads) & Official ASNs.
-# UPDATED: 2026-10
+# UPDATED: 2026-12
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,Amazon.list,Amazon,extended-matching
 # ==============================================================================
@@ -246,3 +246,14 @@ IP-CIDR,199.9.248.0/21,no-resolve
 IP-ASN,46489,no-resolve
 IP-ASN,16509,no-resolve
 IP-ASN,14618,no-resolve
+
+# ------------------------------------------------------------------------------
+# 13. Supplemented Amazon AI, AWS & Media Endpoints (补充 AI、AWS 与生态域名)
+# ------------------------------------------------------------------------------
+DOMAIN-SUFFIX,amazon.dev
+DOMAIN-SUFFIX,kiro.aws
+DOMAIN-SUFFIX,aws.training
+DOMAIN-SUFFIX,primegaming.com
+DOMAIN-SUFFIX,audible.co
+DOMAIN,bedrock-agent-runtime.us-east-1.amazonaws.com
+DOMAIN,bedrock-agent-runtime.us-west-2.amazonaws.com

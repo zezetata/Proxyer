@@ -4,7 +4,7 @@
 #              Streaming, Social, Cloud/SaaS, DevOps, Package Registries,
 #              Design, Productivity & Fintech) not in dedicated brand rule-sets.
 #              Each company includes main domains, shorteners, CDNs, APIs & auth.
-# UPDATED: 2026-10
+# UPDATED: 2026-12
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/USA_SERVICE.list,"🇺🇸 USA Service",extended-matching
 # ==============================================================================
@@ -182,7 +182,7 @@ DOMAIN-SUFFIX,netflixdnstest9.com
 DOMAIN-SUFFIX,fast.com
 DOMAIN-SUFFIX,netflixinvestor.com
 DOMAIN-SUFFIX,netflixstudios.com
-DOMAIN-SUFFIX, netflixtechblog.com
+DOMAIN-SUFFIX,netflixtechblog.com
 IP-ASN,2906,no-resolve
 IP-ASN,40027,no-resolve
 
@@ -309,8 +309,6 @@ DOMAIN-SUFFIX,quora.com
 DOMAIN-SUFFIX,quoracdn.net
 DOMAIN-SUFFIX,qr.ae
 DOMAIN-SUFFIX,medium.com
-DOMAIN-SUFFIX,medium.amam
-DOMAIN-SUFFIX,miro.medium.com
 DOMAIN-SUFFIX,substack.com
 DOMAIN-SUFFIX,substackcdn.com
 DOMAIN-SUFFIX,ghost.org
@@ -382,7 +380,6 @@ DOMAIN-SUFFIX,about.me
 DOMAIN-SUFFIX,producthunt.com
 DOMAIN-SUFFIX,ph-static.com
 DOMAIN-SUFFIX,indiehackers.com
-DOMAIN-SUFFIX,goodreads.com
 DOMAIN-SUFFIX,nextdoor.com
 DOMAIN-SUFFIX,meetup.com
 DOMAIN-SUFFIX,eventbrite.com
@@ -492,7 +489,6 @@ DOMAIN-SUFFIX,feedly.com
 DOMAIN-SUFFIX,flipboard.com
 DOMAIN-SUFFIX,readwise.io
 DOMAIN-SUFFIX,instapaper.com
-DOMAIN-SUFFIX,inoreader.com
 DOMAIN-SUFFIX,raindrop.io
 DOMAIN-SUFFIX,omnivore.app
 DOMAIN-SUFFIX,matter.xyz
@@ -502,7 +498,6 @@ DOMAIN-SUFFIX,dictionary.com
 DOMAIN-SUFFIX,merriam-webster.com
 DOMAIN-SUFFIX,urbandictionary.com
 DOMAIN-SUFFIX,britannica.com
-DOMAIN-SUFFIX,goodreads.com
 DOMAIN-SUFFIX,ifixit.com
 
 # ------------------------------------------------------------------------------
@@ -546,7 +541,7 @@ DOMAIN-SUFFIX,adobeccstatic.com
 DOMAIN-SUFFIX,adobedtm.com
 DOMAIN-SUFFIX,adobess.com
 DOMAIN-SUFFIX,adobestock.com
-DOMAIN-SUFFIX,Creativecloud.com
+DOMAIN-SUFFIX,creativecloud.com
 DOMAIN-SUFFIX,typekit.com
 DOMAIN-SUFFIX,typekit.net
 DOMAIN-SUFFIX,ftcdn.net
@@ -577,7 +572,6 @@ DOMAIN-SUFFIX,monday.com
 DOMAIN-SUFFIX,clickup.com
 DOMAIN-SUFFIX,coda.io
 DOMAIN-SUFFIX,obsidian.md
-DOMAIN-SUFFIX,publish.obsidian.md
 DOMAIN-SUFFIX,roamresearch.com
 DOMAIN-SUFFIX,logseq.com
 DOMAIN-SUFFIX,evernote.com
@@ -602,7 +596,6 @@ DOMAIN-SUFFIX,dropboxusercontent.com
 DOMAIN-SUFFIX,dropboxstatic.com
 DOMAIN-SUFFIX,dropboxforums.com
 DOMAIN-SUFFIX,db.tt
-DOMAIN-SUFFIX,paper.dropbox.com
 DOMAIN-SUFFIX,box.com
 DOMAIN-SUFFIX,box.net
 DOMAIN-SUFFIX,boxcdn.net
@@ -616,7 +609,7 @@ DOMAIN-SUFFIX,1passwordservices.com
 DOMAIN-SUFFIX,agilebits.com
 DOMAIN-SUFFIX,bitwarden.com
 DOMAIN-SUFFIX,bitwarden.net
-DOMAIN-SUFFIX, bitwarden.eu
+DOMAIN-SUFFIX,bitwarden.eu
 DOMAIN-SUFFIX,lastpass.com
 DOMAIN-SUFFIX,dashlane.com
 DOMAIN-SUFFIX,yubico.com
@@ -670,7 +663,7 @@ DOMAIN-SUFFIX,onrender.com
 DOMAIN-SUFFIX,fly.io
 DOMAIN-SUFFIX,fly.dev
 DOMAIN-SUFFIX,railway.app
-DOMAIN-SUFFIX, railway.com
+DOMAIN-SUFFIX,railway.com
 DOMAIN-SUFFIX,digitalocean.com
 DOMAIN-SUFFIX,digitaloceanspaces.com
 DOMAIN-SUFFIX,do.co
@@ -735,7 +728,6 @@ DOMAIN-SUFFIX,pstmn.io
 DOMAIN-SUFFIX,insomnia.rest
 DOMAIN-SUFFIX,hoppscotch.io
 DOMAIN-SUFFIX,swagger.io
-DOMAIN-SUFFIX,apifox.com
 DOMAIN-SUFFIX,ngrok.com
 DOMAIN-SUFFIX,ngrok.io
 DOMAIN-SUFFIX,ngrok-free.app
@@ -812,7 +804,7 @@ DOMAIN-SUFFIX,nuxt.com
 DOMAIN-SUFFIX,svelte.dev
 DOMAIN-SUFFIX,astro.build
 DOMAIN-SUFFIX,solidjs.com
-DOMAIN-SUFFIX, remix.run
+DOMAIN-SUFFIX,remix.run
 DOMAIN-SUFFIX,tailwindcss.com
 DOMAIN-SUFFIX,tailwindui.com
 DOMAIN-SUFFIX,shadcn.com
@@ -824,7 +816,7 @@ DOMAIN-SUFFIX,framer.website
 DOMAIN-SUFFIX,webflow.com
 DOMAIN-SUFFIX,webflow.io
 DOMAIN-SUFFIX,threejs.org
-DOMAIN-SUFFIX,Babylonjs.com
+DOMAIN-SUFFIX,babylonjs.com
 DOMAIN-SUFFIX,electronjs.org
 DOMAIN-SUFFIX,tauri.app
 DOMAIN-SUFFIX,expo.dev
@@ -832,8 +824,6 @@ DOMAIN-SUFFIX,expo.io
 DOMAIN-SUFFIX,ionicframework.com
 
 # > macOS Productivity & Developer Utilities (Raycast / Proxifier / iTerm2 / Homebrew 等)
-DOMAIN-SUFFIX,raycast.com
-DOMAIN-SUFFIX,ray.so
 DOMAIN-SUFFIX,alfredapp.com
 DOMAIN-SUFFIX,iterm2.com
 DOMAIN-SUFFIX,proxifier.com
@@ -884,11 +874,9 @@ DOMAIN-SUFFIX,unpkg.com
 DOMAIN-SUFFIX,cdnjs.com
 DOMAIN-SUFFIX,esm.sh
 DOMAIN-SUFFIX,skypack.dev
-DOMAIN-SUFFIX,bootcdn.net
 DOMAIN-SUFFIX,letsencrypt.org
 DOMAIN-SUFFIX,lencr.org
 DOMAIN-SUFFIX,digicert.com
-DOMAIN-SUFFIX,ocsp.digicert.com
 DOMAIN-SUFFIX,sectigo.com
 DOMAIN-SUFFIX,comodoca.com
 DOMAIN-SUFFIX,globalsign.com
@@ -984,7 +972,7 @@ DOMAIN-SUFFIX,singular.net
 DOMAIN-SUFFIX,onesignal.com
 DOMAIN-SUFFIX,urbanairship.com
 DOMAIN-SUFFIX,braze.com
-DOMAIN-SUFFIX,cleverTap.com
+DOMAIN-SUFFIX,clevertap.com
 DOMAIN-SUFFIX,customer.io
 DOMAIN-SUFFIX,revenuecat.com
 DOMAIN-SUFFIX,paddle.com
@@ -1083,7 +1071,6 @@ DOMAIN-SUFFIX,instacart.com
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,stripe.network
 DOMAIN-SUFFIX,stripecdn.com
-DOMAIN-SUFFIX,js.stripe.com
 DOMAIN-SUFFIX,squareup.com
 DOMAIN-SUFFIX,square.com
 DOMAIN-SUFFIX,cash.app
@@ -1121,7 +1108,7 @@ DOMAIN-SUFFIX,ibkr.com
 DOMAIN-SUFFIX,robinhood.com
 DOMAIN-SUFFIX,webull.com
 DOMAIN-SUFFIX,moomoo.com
-DOMAIN-SUFFIX, snowballsecurities.com
+DOMAIN-SUFFIX,snowballsecurities.com
 DOMAIN-SUFFIX,itiger.com
 DOMAIN-SUFFIX,laohu8.com
 DOMAIN-SUFFIX,firstrade.com
@@ -1141,7 +1128,7 @@ DOMAIN-SUFFIX,finviz.com
 DOMAIN-SUFFIX,barchart.com
 DOMAIN-SUFFIX,investing.com
 DOMAIN-SUFFIX,tradingview.com
-DOMAIN-SUFFIX,FRED.stlouisfed.org
+DOMAIN-SUFFIX,fred.stlouisfed.org
 
 # > US Regulated Crypto, Web3 Infra, RPC Nodes & Wallets (美国本土合规加密所、公链 RPC 与钱包)
 DOMAIN-SUFFIX,coinbase.com
@@ -1173,7 +1160,7 @@ DOMAIN-SUFFIX,jup.ag
 DOMAIN-SUFFIX,raydium.io
 DOMAIN-SUFFIX,aptoslabs.com
 DOMAIN-SUFFIX,sui.io
-DOMAIN-SUFFIX,Monad.xyz
+DOMAIN-SUFFIX,monad.xyz
 DOMAIN-SUFFIX,berachain.com
 DOMAIN-SUFFIX,celestia.org
 DOMAIN-SUFFIX,cosmos.network
@@ -1234,7 +1221,6 @@ DOMAIN-SUFFIX,ziprecruiter.com
 DOMAIN-SUFFIX,monster.com
 DOMAIN-SUFFIX,dice.com
 DOMAIN-SUFFIX,upwork.com
-DOMAIN-SUFFIX,upwork.CTT
 DOMAIN-SUFFIX,remoteok.com
 DOMAIN-SUFFIX,weworkremotely.com
 DOMAIN-SUFFIX,remotive.com
@@ -1285,14 +1271,38 @@ DOMAIN-SUFFIX,neuralink.com
 DOMAIN-SUFFIX,boringcompany.com
 
 # Infini.money Ruleset
-DOMAIN,infini.money
-DOMAIN,www.infini.money
-DOMAIN,app.infini.money
-DOMAIN,business.infini.money
-DOMAIN,help.infini.money
-DOMAIN,developer.infini.money
-DOMAIN,openapi.infini.money
-DOMAIN,openapi-sandbox.infini.money
-DOMAIN,home-sandbox.infini.money
 DOMAIN-SUFFIX,infini.money
 USER-AGENT,Infini*
+
+# ------------------------------------------------------------------------------
+# 10. Supplemented US DevTools, SaaS, Infra & Fintech (补充美国开发与基础设施新域)
+# ------------------------------------------------------------------------------
+DOMAIN-SUFFIX,beehiiv.com
+DOMAIN-SUFFIX,kit.com
+DOMAIN-SUFFIX,convertkit.com
+DOMAIN-SUFFIX,vercel.live
+DOMAIN-SUFFIX,resend.com
+DOMAIN-SUFFIX,loops.so
+DOMAIN-SUFFIX,postmarkapp.com
+DOMAIN-SUFFIX,turso.io
+DOMAIN-SUFFIX,temporal.io
+DOMAIN-SUFFIX,inngest.com
+DOMAIN-SUFFIX,trigger.dev
+DOMAIN-SUFFIX,ghostty.org
+DOMAIN-SUFFIX,orbstack.dev
+DOMAIN-SUFFIX,astral.sh
+DOMAIN-SUFFIX,ruff.rs
+DOMAIN-SUFFIX,biomejs.dev
+DOMAIN-SUFFIX,oxc.rs
+DOMAIN-SUFFIX,tanstack.com
+DOMAIN-SUFFIX,trpc.io
+DOMAIN-SUFFIX,hono.dev
+DOMAIN-SUFFIX,zod.dev
+DOMAIN-SUFFIX,figma.site
+DOMAIN-SUFFIX,framer.ai
+DOMAIN-SUFFIX,rive.app
+DOMAIN-SUFFIX,lottiefiles.com
+DOMAIN-SUFFIX,stripe.dev
+DOMAIN-SUFFIX,base.dev
+DOMAIN-SUFFIX,privy.io
+DOMAIN-SUFFIX,turnkey.com

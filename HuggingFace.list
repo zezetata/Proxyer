@@ -3,9 +3,9 @@
 # DESCRIPTION: Covers Hugging Face Hub, Git LFS & Xet Storage CDNs (cas-bridge),
 #              Spaces (*.hf.space), Inference Endpoints, Gradio, Argilla & CLI.
 #              Strictly excludes domestic mirrors (e.g., hf-mirror.com).
-# UPDATED: 2026-10
+# UPDATED: 2026-12
 # USAGE IN SURGE (Surge.conf):
-#   RULE-SET,HuggingFace.list,AI-or-Proxy,extended-matching
+#   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/HuggingFace.list,"🤗 HuggingFace",extended-matching
 # ==============================================================================
 
 # ------------------------------------------------------------------------------
@@ -13,33 +13,35 @@
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,huggingface.com
-DOMAIN-SUFFIX,hf.co
 DOMAIN-SUFFIX,huggingface.tech
+DOMAIN-SUFFIX,huggingface.org
+DOMAIN-SUFFIX,hf.co
 
 # ------------------------------------------------------------------------------
 # 2. Model Weights, Datasets, Git LFS & Xet Storage CDNs (大模型权重与数据集高速下载网关)
 # 极其重要：通过 git-lfs / huggingface-cli / hf_transfer 拉取数十 GB 的 safetensors/gguf 模型时，
-#           302 重定向后的真实大文件流量走的是以下 CDN 与 Xet (cas-bridge) 边缘域名！
+#           302 重定向后的真实大文件流量走的是 Xet (xethub / cas-bridge) 与 LFS CDN 边缘域名。
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,xethub.com
+DOMAIN-SUFFIX,xetdata.com
 
 # ------------------------------------------------------------------------------
 # 3. Hugging Face Spaces, Inference API & Endpoints (在线 AI 应用容器与推理端点)
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,hf.space
 DOMAIN-SUFFIX,huggingface.space
-DOMAIN-SUFFIX,endpoints.huggingface.cloud
 DOMAIN-SUFFIX,huggingface.cloud
 
-
 # ------------------------------------------------------------------------------
-# 4. Gradio, Argilla & Acquired Ecosystem (Gradio 交互界面、内网穿透隧道与收购项目)
+# 4. Gradio, Argilla, LeRobot & Acquired Ecosystem (Gradio 交互界面、隧道与收购项目)
 # 注：本地运行 Gradio 开启 share=True 时依赖 gradio.live 建立 FRP 隧道
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,gradio.app
 DOMAIN-SUFFIX,gradio.live
 DOMAIN-SUFFIX,gradio.dev
 DOMAIN-SUFFIX,argilla.io
+DOMAIN-SUFFIX,pollen-robotics.com
+DOMAIN-SUFFIX,lerobot.org
 
 # ------------------------------------------------------------------------------
 # 5. Process & Client User-Agent Rules (命令行下载工具与 Python SDK 标识匹配)

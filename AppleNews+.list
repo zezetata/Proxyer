@@ -1,19 +1,38 @@
-# Apple News
+# ==============================================================================
+# NAME: Apple News & Apple News+ Complete Rule-Set (AppleNews+.list)
+# DESCRIPTION: Covers Apple News, Apple News+ Audio/Magazines, Sports Events,
+#              Puzzles, Region Configuration, iCloud Gateway & Client Processes.
+# UPDATED: 2026-12
+# USAGE IN SURGE (Surge.conf):
+#   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/AppleNews+.list,"📰 Apple News+",extended-matching
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. Core Apple News & News+ Endpoints (新闻主站、内容分发、音频与订阅配置)
+# ------------------------------------------------------------------------------
+DOMAIN-SUFFIX,apple.news
 DOMAIN-SUFFIX,ls.apple.com
-DOMAIN,apple.comscoreresearch.com
-DOMAIN,bag.itunes.apple.com
-DOMAIN,gateway.icloud.com
+DOMAIN,news.apple.com
 DOMAIN,news-assets.apple.com
 DOMAIN,news-client.apple.com
 DOMAIN,news-client-search.apple.com
 DOMAIN,news-edge.apple.com
 DOMAIN,news-events.apple.com
 DOMAIN,news-sports-events.apple.com
-DOMAIN,newsletter-edge.apple.com
-DOMAIN,fpinit.itunes.apple.com
-DOMAIN,gspe1-ssl.ls.apple.com
-DOMAIN,c.apple.news
 DOMAIN,news-todayconfig-edge.apple.com
+DOMAIN,newsletter-edge.apple.com
+DOMAIN,apple.comscoreresearch.com
+
+# ------------------------------------------------------------------------------
+# 2. Region Detection, Store Bag & iCloud Sync (地区校验与 iCloud 同步接口)
+# ------------------------------------------------------------------------------
+DOMAIN,bag.itunes.apple.com
+DOMAIN,fpinit.itunes.apple.com
+DOMAIN,gateway.icloud.com
+
+# ------------------------------------------------------------------------------
+# 3. Audio Narratives, User-Agent & Process Rules (有声新闻、UA 与进程匹配)
+# ------------------------------------------------------------------------------
 URL-REGEX,^https?:\/\/news-assets\.apple\.com\/(audio-narrative|podcast\/audio)\/.*
 USER-AGENT,News*
 USER-AGENT,AppleNews*

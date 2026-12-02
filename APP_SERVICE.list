@@ -6,7 +6,7 @@
 #              dedicated CDNs, static assets, APIs, auth & media streaming domains.
 #              Strictly excludes US services (in USA_SERVICE.list), China domestic
 #              services (in China.list), AI services (in AGI.list) & brand lists.
-# UPDATED: 2026-10
+# UPDATED: 2026-12
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/APP_SERVICE.list,"🌀 Automatic",extended-matching
 # ==============================================================================
@@ -104,7 +104,6 @@ DOMAIN-SUFFIX,mingpao.com
 DOMAIN-SUFFIX,hkej.com
 DOMAIN-SUFFIX,rthk.hk
 DOMAIN-SUFFIX,on.cc
-DOMAIN-SUFFIX,Orientaldaily.on.cc
 DOMAIN-SUFFIX,stheadline.com
 DOMAIN-SUFFIX,am730.com.hk
 DOMAIN-SUFFIX,inmediahk.net
@@ -138,7 +137,7 @@ DOMAIN-SUFFIX,kyodonews.net
 DOMAIN-SUFFIX,japantimes.co.jp
 DOMAIN-SUFFIX,toyokeizai.net
 DOMAIN-SUFFIX,yna.co.kr
-DOMAIN-SUFFIX,Yonhapnews.co.kr
+DOMAIN-SUFFIX,yonhapnews.co.kr
 DOMAIN-SUFFIX,chosun.com
 DOMAIN-SUFFIX,joongang.co.kr
 DOMAIN-SUFFIX,donga.com
@@ -239,7 +238,7 @@ DOMAIN-SUFFIX,myvideo.net.tw
 DOMAIN-SUFFIX,catchplay.com
 DOMAIN-SUFFIX,viu.com
 DOMAIN-SUFFIX,viu.tv
-DOMAIN-SUFFIX,Viu.now.com
+DOMAIN-SUFFIX,viu.now.com
 DOMAIN-SUFFIX,mytvsuper.com
 DOMAIN-SUFFIX,tvb.com
 
@@ -286,7 +285,6 @@ DOMAIN-SUFFIX,snow.me
 DOMAIN-SUFFIX,zepeto.me
 DOMAIN-SUFFIX,band.us
 DOMAIN-SUFFIX,vlive.tv
-DOMAIN-SUFFIX,papago.naver.com
 DOMAIN-SUFFIX,yahoo.co.jp
 DOMAIN-SUFFIX,yimg.jp
 DOMAIN-SUFFIX,tver-yahoo.jp
@@ -448,7 +446,6 @@ DOMAIN-SUFFIX,pcloud.link
 DOMAIN-SUFFIX,wetransfer.com
 DOMAIN-SUFFIX,we.tl
 DOMAIN-SUFFIX,infomaniak.com
-DOMAIN-SUFFIX,kdrive.infomaniak.com
 DOMAIN-SUFFIX,terabox.com
 DOMAIN-SUFFIX,terabox.app
 DOMAIN-SUFFIX,teraboxcdn.com
@@ -636,7 +633,6 @@ DOMAIN-SUFFIX,oed.com
 DOMAIN-SUFFIX,collinsdictionary.com
 DOMAIN-SUFFIX,macmillandictionary.com
 DOMAIN-SUFFIX,wordreference.com
-DOMAIN-SUFFIX,linguee.com
 DOMAIN-SUFFIX,reverso.net
 DOMAIN-SUFFIX,ielts.org
 DOMAIN-SUFFIX,ieltsliz.com
@@ -737,7 +733,6 @@ DOMAIN-SUFFIX,binance.org
 DOMAIN-SUFFIX,binance.cloud
 DOMAIN-SUFFIX,binance.vision
 DOMAIN-SUFFIX,bnbstatic.com
-DOMAIN-SUFFIX,Apps.binance.com
 DOMAIN-SUFFIX,bnbchain.org
 DOMAIN-SUFFIX,bscscan.com
 DOMAIN-SUFFIX,trustwallet.com
@@ -747,7 +742,6 @@ DOMAIN-SUFFIX,okx.com
 DOMAIN-SUFFIX,okex.com
 DOMAIN-SUFFIX,oklink.com
 DOMAIN-SUFFIX,okcoin.com
-DOMAIN-SUFFIX,static.okx.com
 
 # > Bybit, Bitget, Gate.io, HTX (Huobi), KuCoin & MEXC (主流离岸交易所)
 DOMAIN-SUFFIX,bybit.com
@@ -815,3 +809,37 @@ DOMAIN-SUFFIX,aex.com
 DOMAIN-SUFFIX,bibox.com
 DOMAIN-SUFFIX,ftx.com
 DOMAIN-SUFFIX,zb.com
+
+# ------------------------------------------------------------------------------
+# 10. Supplemented Non-US Services, Media, Anime & Web3 (补充非美主流服务与镜像)
+# ------------------------------------------------------------------------------
+DOMAIN-SUFFIX,proton.ch
+DOMAIN-SUFFIX,protondrive.com
+DOMAIN-SUFFIX,protonpass.com
+DOMAIN-SUFFIX,mullvad.com
+DOMAIN-SUFFIX,annas-archive.gs
+DOMAIN-SUFFIX,annas-archive.pm
+DOMAIN-SUFFIX,z-lib.gd
+DOMAIN-SUFFIX,singlelogin.cc
+DOMAIN-SUFFIX,heise.de
+DOMAIN-SUFFIX,tagesschau.de
+DOMAIN-SUFFIX,abc.net.au
+DOMAIN-SUFFIX,cbc.ca
+DOMAIN-SUFFIX,globalnews.ca
+DOMAIN-SUFFIX,globeandmail.com
+DOMAIN-SUFFIX,qobuz.com
+DOMAIN-SUFFIX,niconico.jp
+DOMAIN-SUFFIX,cmoa.jp
+DOMAIN-SUFFIX,bookwalker.jp
+DOMAIN-SUFFIX,skeb.jp
+DOMAIN-SUFFIX,fantia.jp
+DOMAIN-SUFFIX,line.biz
+DOMAIN-SUFFIX,kakaotalk.com
+DOMAIN-SUFFIX,tving.com
+DOMAIN-SUFFIX,wavve.com
+DOMAIN-SUFFIX,watcha.com
+DOMAIN-SUFFIX,bitget.site
+DOMAIN-SUFFIX,okx.cab
+DOMAIN-SUFFIX,bybitglobal.com
+DOMAIN-SUFFIX,hyperliquid.xyz
+DOMAIN-SUFFIX,backpack.exchange

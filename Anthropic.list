@@ -2,41 +2,46 @@
 # NAME: Anthropic & Claude Complete Rule-Set (Anthropic.list)
 # DESCRIPTION: Covers Claude Web/Desktop/Mobile, Claude API, Claude Code (CLI),
 #              Artifacts & MCP Sandboxes, OAuth, Telemetry/Feature Flags & ASN/IPs.
-# UPDATED: 2026-10
+# UPDATED: 2026-12
 # USAGE IN SURGE (Surge.conf):
-#   RULE-SET,Anthropic.list,Anthropic,extended-matching
+#   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/Anthropic.list,"🤖 Claude",extended-matching
 # ==============================================================================
 
 # ------------------------------------------------------------------------------
-# 1. Core Anthropic & Claude Domains (核心主站、API、平台与短链后缀)
+# 1. Core Anthropic & Claude Domains (核心主站、API、文档平台与短链后缀)
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,anthropic.io
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claude.gg
+DOMAIN-SUFFIX,claude.dev
 DOMAIN-SUFFIX,clau.de
 DOMAIN-SUFFIX,skilljar.com
 
 # ------------------------------------------------------------------------------
-# 2. Artifacts, Sandboxes & MCP (Model Context Protocol) Ecosystem (预览沙盒与 MCP 服务)
+# 2. Artifacts, Sandboxes, CDN & MCP Ecosystem (预览沙盒、静态分发与 MCP 协议)
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,modelcontextprotocol.io
+DOMAIN,servd-anthropic-website.b-cdn.net
 
 # ------------------------------------------------------------------------------
 # 3. Feature Flags, A/B Testing & Telemetry (特性开关、风控校验与遥测接口)
 # 注：Claude 客户端与网页端高度依赖 Statsig / GrowthBook 下发功能权限与区域可用性配置，
-#     若這些域名直连暴露非支持区 IP，极易触发账号风控或新功能（如 Computer Use / 沙盒）被隐藏。
+#     若这些域名直连暴露非支持区 IP，极易触发账号风控或新功能被隐藏。
 # ------------------------------------------------------------------------------
 DOMAIN,beyond.statsigapi.net
 DOMAIN,featureassets.org
+DOMAIN,featuregates.org
 DOMAIN,prodregistryv2.org
 DOMAIN,cdn.growthbook.io
 DOMAIN,cdn.usefathom.com
 DOMAIN,o1158394.ingest.us.sentry.io
 
 # ------------------------------------------------------------------------------
-# 4. Customer Support & Payment Auth Widget (内置客服组件与验证关联域名 - 按需保留)
+# 4. Customer Support & Payment Auth Widget (内置客服组件与验证关联域名)
 # ------------------------------------------------------------------------------
 DOMAIN,widget.intercom.io
 DOMAIN,api-iam.intercom.io
@@ -44,6 +49,7 @@ DOMAIN,js.intercomcdn.com
 
 # ------------------------------------------------------------------------------
 # 5. Process & Client User-Agent Rules (macOS / iOS 客户端与 Claude Code CLI 进程匹配)
+# 注：默认注释，避免 claude CLI 的本地 localhost / MCP 请求被强制转发至代理
 # ------------------------------------------------------------------------------
 # USER-AGENT,Claude*
 # USER-AGENT,*claude*

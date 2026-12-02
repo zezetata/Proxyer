@@ -2,9 +2,9 @@
 # NAME: Telegram Complete Ecosystem Rule-Set (Telegram.list)
 # DESCRIPTION: Covers Telegram Core, MTProto Data Centers (DC1-DC5), Web/Clients,
 #              Media CDNs, Telegraph, Fragment/TON Ecosystem, Processes & ASNs.
-# UPDATED: 2026-10
+# UPDATED: 2026-12
 # USAGE IN SURGE (Surge.conf):
-#   RULE-SET,Telegram.list,Telegram,extended-matching
+#   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/Telegram.list,"✈️ Telegram",extended-matching
 # ==============================================================================
 
 # ------------------------------------------------------------------------------
@@ -15,6 +15,7 @@ DOMAIN-SUFFIX,telegram.me
 DOMAIN-SUFFIX,telegram.dog
 DOMAIN-SUFFIX,telegram.space
 DOMAIN-SUFFIX,t.me
+DOMAIN-SUFFIX,tg.me
 DOMAIN-SUFFIX,tx.me
 DOMAIN-SUFFIX,tdesktop.com
 DOMAIN-SUFFIX,tg.dev
@@ -33,17 +34,20 @@ DOMAIN-KEYWORD,telegram
 # 3. Telegraph Publishing & Instant View (Telegraph 匿名长文发布与即时预览服务)
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,telegra.ph
+DOMAIN-SUFFIX,legra.ph
 DOMAIN-SUFFIX,graph.org
 
 # ------------------------------------------------------------------------------
-# 4. Fragment, Username/Number Auctions, Ads & TON Ecosystem (拍卖平台、广告与小程序)
+# 4. Fragment, Username/Number Auctions, Ads & TON Ecosystem (拍卖平台、钱包与小程序)
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,fragment.com
-DOMAIN-SUFFIX,promote.telegram.org
 DOMAIN-SUFFIX,comments.app
 DOMAIN-SUFFIX,quiz.directory
 DOMAIN-SUFFIX,ton.org
 DOMAIN-SUFFIX,ton.app
+DOMAIN-SUFFIX,toncoin.org
+DOMAIN-SUFFIX,wallet.tg
+DOMAIN-SUFFIX,tonkeeper.com
 
 # ------------------------------------------------------------------------------
 # 5. Popular Third-Party Telegram Clients (主流第三方客户端更新与云配同步域名)
@@ -71,18 +75,21 @@ PROCESS-NAME,Nicegram
 PROCESS-NAME,AyuGram
 
 # ------------------------------------------------------------------------------
-# 7. Telegram MTProto Data Centers (DC1 - DC5) Core IPv4 & IPv6 Blocks (核心数据中心 IP 段)
+# 7. Telegram MTProto Data Centers (DC1 - DC5) Core IPv4 & IPv6 Blocks (完整核心 IP 段)
 # 极其重要：Telegram 客户端绝大部分聊天、图片、语音通话直接通过 MTProto 协议连接裸 IP，
-#           不发起任何 DNS 域名请求！因此 IP-CIDR 与 IP-ASN 是 Telegram 分流的绝对核心。
-#   - DC1 (US, Miami):         149.154.172.0/22
-#   - DC2 & DC4 (NL, Amsterdam): 149.154.160.0/20, 149.154.164.0/22, 149.154.168.0/22
-#   - DC3 (US, Miami):         149.154.172.0/22
-#   - DC5 (SG, Singapore):     91.108.56.0/22, 185.76.151.0/24
+#           不发起任何 DNS 域名请求，以下为官方全量 DC1-DC5 IPv4/IPv6 段。
 # ------------------------------------------------------------------------------
 IP-CIDR,91.105.192.0/23,no-resolve
+IP-CIDR,91.108.4.0/22,no-resolve
+IP-CIDR,91.108.8.0/22,no-resolve
+IP-CIDR,91.108.12.0/22,no-resolve
+IP-CIDR,91.108.16.0/22,no-resolve
+IP-CIDR,91.108.20.0/22,no-resolve
+IP-CIDR,91.108.56.0/22,no-resolve
 IP-CIDR,95.161.64.0/20,no-resolve
 IP-CIDR,109.239.140.0/24,no-resolve
 IP-CIDR,139.59.210.98/32,no-resolve
+IP-CIDR,149.154.160.0/20,no-resolve
 IP-CIDR,185.76.151.0/24,no-resolve
 IP-CIDR,196.55.216.167/32,no-resolve
 IP-CIDR,205.172.60.0/22,no-resolve
@@ -93,11 +100,6 @@ IP-CIDR6,2a0a:f280::/32,no-resolve
 
 # ------------------------------------------------------------------------------
 # 8. Telegram Official ASNs (Telegram 全球五大官方自治系统号兜底)
-#   - AS62041 (Telegram Messenger Inc - Europe/Global)
-#   - AS62014 (Telegram Messenger Inc - Core DC)
-#   - AS59930 (Telegram Messenger Inc - Asia/Singapore DC5)
-#   - AS44907 (Telegram Messenger Inc - CIS/Eastern Europe)
-#   - AS211157 (Telegram Messenger Inc - New Anycast Blocks)
 # ------------------------------------------------------------------------------
 IP-ASN,62041,no-resolve
 IP-ASN,62014,no-resolve

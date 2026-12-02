@@ -1,17 +1,20 @@
 # ==============================================================================
-# NAME: X, xAI (Grok), Cursor & SpaceX Complete Rule-Set (X_xAI_Cursor.list)
-# DESCRIPTION: Covers X (Twitter), xAI & Grok / Grokbot, Cursor AI IDE,
+# NAME: X, xAI (Grok), Cursor & SpaceX Complete Rule-Set (X.list)
+# DESCRIPTION: Covers X (Twitter), xAI & Grok / Grok Build, Cursor AI IDE,
 #              SpaceX & Starlink, Media CDNs, Client Processes & Official ASNs.
-# UPDATED: 2026-10
+# UPDATED: 2026-12
 # USAGE IN SURGE (Surge.conf):
-#   RULE-SET,X_xAI_Cursor.list,AI-or-Proxy,extended-matching
+#   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/X.list,"✖️ X",extended-matching
 # ==============================================================================
 
 # ------------------------------------------------------------------------------
-# 1. xAI & Grok / Grokbot Ecosystem (xAI 官方平台、Grok 网页/客户端与 API 接口)
-# 注：Grok 独立站与 API 对部分地区（如香港/欧盟未合规节点）有严格校验，建议指向美国固定节点
+# 1. xAI & Grok Ecosystem (xAI 官方平台、Grok 网页/客户端、资源站与 API 接口)
+# 注：Grok 独立站与 API 对部分地区有严格校验，建议指向美国固定节点
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,xai.com
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grokusercontent.com
 
 # ------------------------------------------------------------------------------
 # 2. Cursor AI IDE & Anysphere Ecosystem (Cursor 编辑器、Tab 补全、Agent 与插件市场)
@@ -22,16 +25,18 @@ DOMAIN-SUFFIX,cursor.com
 DOMAIN-SUFFIX,cursor.sh
 DOMAIN-SUFFIX,cursorapi.com
 DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursor.directory
 DOMAIN-SUFFIX,anysphere.inc
 DOMAIN-SUFFIX,anysphere.co
-DOMAIN,marketplace.cursorapi.com
-DOMAIN,download.todesktop.com
+DOMAIN-SUFFIX,todesktop.com
 DOMAIN-SUFFIX,open-vsx.org
 
 # ------------------------------------------------------------------------------
 # 3. X (Twitter) Core, Shorteners & Media CDN (X 社交主站、短链、音视频流与图床)
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,x.com
+DOMAIN-SUFFIX,xcorp.com
+DOMAIN-SUFFIX,xpayments.com
 DOMAIN-SUFFIX,twitter.com
 DOMAIN-SUFFIX,t.co
 DOMAIN-SUFFIX,twimg.com
@@ -51,7 +56,6 @@ DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,cms-twdigitalassets.com
 DOMAIN-SUFFIX,tellapart.com
 DOMAIN-SUFFIX,tweetdeck.com
-DOMAIN,api.twitter.com
 DOMAIN-KEYWORD,twitter
 
 # ------------------------------------------------------------------------------
@@ -59,20 +63,18 @@ DOMAIN-KEYWORD,twitter
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,spacex.com
 DOMAIN-SUFFIX,starlink.com
+DOMAIN-SUFFIX,starlink.net
 DOMAIN-SUFFIX,starlink.sx
 DOMAIN-SUFFIX,starlinkisp.net
 
 # ------------------------------------------------------------------------------
 # 5. Process & Client User-Agent Rules (macOS / iOS 客户端、Grok 与 Cursor 进程匹配)
 # ------------------------------------------------------------------------------
-# Cursor IDE Desktop Processes (macOS / Windows)
 PROCESS-NAME,Cursor
 PROCESS-NAME,Cursor Helper
 PROCESS-NAME,Cursor Helper (Renderer)
 PROCESS-NAME,Cursor Helper (Plugin)
 PROCESS-NAME,cursor
-
-# X / Grok / Starlink Client User-Agents
 USER-AGENT,Grok*
 USER-AGENT,*Grok*
 USER-AGENT,Cursor*
@@ -85,7 +87,6 @@ USER-AGENT,Starlink*
 # 6. Official ASNs & Core Anycast IP Blocks (X / SpaceX 官方自治系统号与核心 IP 段)
 # 注：用于兜底 X 语音空间 (Spaces)、直播流媒体以及未走域名的客户端长连接请求
 # ------------------------------------------------------------------------------
-# X / Twitter Core IPv4 & IPv6 Blocks
 IP-CIDR,69.195.160.0/19,no-resolve
 IP-CIDR,104.244.40.0/21,no-resolve
 IP-CIDR,185.45.4.0/22,no-resolve
@@ -97,8 +98,6 @@ IP-CIDR,202.160.128.0/22,no-resolve
 IP-CIDR,209.237.192.0/19,no-resolve
 IP-CIDR6,2620:101:8000::/40,no-resolve
 IP-CIDR6,2a01:b740::/32,no-resolve
-
-# X Corp Official ASNs (AS13414, AS35995, AS63179) & SpaceX/Starlink ASNs (AS14593, AS27277)
 IP-ASN,13414,no-resolve
 IP-ASN,35995,no-resolve
 IP-ASN,63179,no-resolve

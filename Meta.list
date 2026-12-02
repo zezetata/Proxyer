@@ -2,7 +2,7 @@
 # NAME: Meta Complete Ecosystem Rule-Set (Meta.list)
 # DESCRIPTION: Covers Meta AI / Llama, Facebook, Instagram, Threads, WhatsApp,
 #              Messenger, Quest/VR (Oculus), Open Source Frameworks & ASN/IPs.
-# UPDATED: 2026-10
+# UPDATED: 2026-12
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,Meta.list,Meta,extended-matching
 # ==============================================================================
@@ -177,3 +177,20 @@ IP-CIDR6,2620:0:1c00::/40,no-resolve
 IP-ASN,32934,no-resolve
 IP-ASN,54115,no-resolve
 IP-ASN,63293,no-resolve
+
+# ------------------------------------------------------------------------------
+# 11. Supplemented Meta Core, AI, Messaging & Open Source (补充核心与开源域名)
+# ------------------------------------------------------------------------------
+DOMAIN-SUFFIX,meta.org
+DOMAIN-SUFFIX,facebookmail.com
+DOMAIN-SUFFIX,fb.audio
+DOMAIN-SUFFIX,messenger.net
+DOMAIN-SUFFIX,workplace.com
+DOMAIN-SUFFIX,instagram.net
+DOMAIN-SUFFIX,ig.com
+DOMAIN-SUFFIX,metaquest.com
+DOMAIN-SUFFIX,oculusforbusiness.com
+DOMAIN-SUFFIX,flow.org
+DOMAIN-SUFFIX,graphql.org
+DOMAIN-SUFFIX,pyre-check.org
+DOMAIN-SUFFIX,velox-lib.io

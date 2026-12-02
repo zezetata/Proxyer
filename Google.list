@@ -2,7 +2,7 @@
 # NAME: Google All-in-One Complete Rule-Set (Google.list)
 # DESCRIPTION: All Google Services, Registry TLDs, AI/Gemini, YouTube, GCP,
 #              Firebase, Android/FCM, DNS, ASN & QUIC Optimization in ONE file.
-# UPDATED: 2026-10
+# UPDATED: 2026-12
 #
 # HOW TO USE IN SURGE (Surge.conf):
 #   [Rule]
@@ -171,18 +171,14 @@ DOMAIN-SUFFIX,intrinsic.ai
 # 5. YouTube & Streaming Media Ecosystem (精准高性能版 - 零第三方误伤)
 # ------------------------------------------------------------------------------
 # 1. 品牌顶级域名与核心主站
-DOMAIN-SUFFIX,youtube
 DOMAIN-SUFFIX,youtube.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,yt.be
 
 # 2. 音视频流分发 (googlevideo) 与缩略图/头像静态资源
-DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,ytimg.com
 DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,ggpht.cn
-DOMAIN-SUFFIX,gvt1.com
-DOMAIN-SUFFIX,gvt2.com
 DOMAIN-SUFFIX,widevine.com
 
 # 3. Google 域下的 YouTube 专用 API 与内嵌播放器接口 (独立分流时必选)
@@ -572,3 +568,23 @@ IP-CIDR6,2a00:1450::/32,no-resolve
 IP-CIDR6,2c0f:fb50::/32,no-resolve
 IP-ASN,15169,no-resolve
 IP-ASN,396982,no-resolve
+
+# ------------------------------------------------------------------------------
+# 13. Supplemented Google AI, Studio & Developer Domains (补充 AI 与开发者新域)
+# ------------------------------------------------------------------------------
+DOMAIN-SUFFIX,google.ai
+DOMAIN-SUFFIX,firebase.studio
+DOMAIN-SUFFIX,googlefiber.net
+DOMAIN,antigravity.google
+DOMAIN,gemini.google
+DOMAIN,jules.google
+DOMAIN,flow.google
+DOMAIN,whisk.google
+DOMAIN,veo.google
+DOMAIN,imagen.google
+DOMAIN,gemma.google
+DOMAIN,idx.google
+DOMAIN,cloud.google
+DOMAIN,meet.google
+DOMAIN,workspace.google
+DOMAIN,ai.google.dev

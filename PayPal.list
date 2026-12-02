@@ -1,3 +1,12 @@
+# ==============================================================================
+# NAME: PayPal, Venmo, Braintree & Xoom Complete Rule-Set (PayPal.list)
+# DESCRIPTION: Covers PayPal Global, Venmo, Braintree, Xoom, Honey, Zettle,
+#              Hyperwallet, Paidy, Static CDNs, User-Agents & Official ASN.
+# UPDATED: 2026-12
+# USAGE IN SURGE (Surge.conf):
+#   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/PayPal.list,"💳 PayPal",extended-matching
+# ==============================================================================
+
 DOMAIN-SUFFIX,account-paypal.info
 DOMAIN-SUFFIX,account-paypal.net
 DOMAIN-SUFFIX,account-paypal.org
@@ -233,3 +242,34 @@ DOMAIN-SUFFIX,xoom.io
 DOMAIN-SUFFIX,xoom.us
 DOMAIN-SUFFIX,xoomcom.com
 USER-AGENT,PayPal*
+
+# ------------------------------------------------------------------------------
+# Regional PayPal Domains, Subsidiaries (Honey / Zettle / Hyperwallet / Paidy) & ASN
+# ------------------------------------------------------------------------------
+DOMAIN-SUFFIX,paypal.co.uk
+DOMAIN-SUFFIX,paypal.de
+DOMAIN-SUFFIX,paypal.fr
+DOMAIN-SUFFIX,paypal.it
+DOMAIN-SUFFIX,paypal.es
+DOMAIN-SUFFIX,paypal.nl
+DOMAIN-SUFFIX,paypal.com.au
+DOMAIN-SUFFIX,paypal.com.br
+DOMAIN-SUFFIX,paypal.com.mx
+DOMAIN-SUFFIX,paypal.com.tw
+DOMAIN-SUFFIX,paypal.co.jp
+DOMAIN-SUFFIX,paypal.net
+DOMAIN-SUFFIX,paypal.org
+DOMAIN-SUFFIX,paypal.co
+DOMAIN-SUFFIX,paypal-static.com
+DOMAIN-SUFFIX,braintree-api.com
+DOMAIN-SUFFIX,venmo.me
+DOMAIN-SUFFIX,honey.com
+DOMAIN-SUFFIX,joinhoney.com
+DOMAIN-SUFFIX,zettle.com
+DOMAIN-SUFFIX,izettle.com
+DOMAIN-SUFFIX,hyperwallet.com
+DOMAIN-SUFFIX,paidy.com
+DOMAIN-SUFFIX,chargehound.com
+DOMAIN-SUFFIX,happyreturns.com
+USER-AGENT,Venmo*
+IP-ASN,17012,no-resolve

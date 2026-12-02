@@ -3,7 +3,7 @@
 # DESCRIPTION: Covers TikTok Web/App, USDS/Oracle Enclave, Video/Live CDNs,
 #              CapCut, Lemon8, TikTok Shop/Ads, Coze/Trae Overseas & ASNs.
 #              Strictly excludes domestic Douyin (.cn / amemv.com / snssdk.com).
-# UPDATED: 2026-10
+# UPDATED: 2026-12
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,TikTok.list,TikTok,extended-matching
 # ==============================================================================
@@ -47,7 +47,6 @@ DOMAIN-SUFFIX,ibyteimg.com
 DOMAIN-SUFFIX,ipstatp.com
 DOMAIN-SUFFIX,isnssdk.com
 DOMAIN-SUFFIX,sgsnssdk.com
-DOMAIN-SUFFIX,fengkongcloud.com
 DOMAIN-SUFFIX,bytefcdn-oversea.com
 DOMAIN-SUFFIX,bytefcdn-ttpeu.com
 DOMAIN-SUFFIX,byteglb.com
@@ -123,3 +122,17 @@ IP-CIDR6,2404:3080::/32,no-resolve
 IP-CIDR6,2605:3b80::/32,no-resolve
 IP-ASN,138699,no-resolve
 IP-ASN,396986,no-resolve
+
+# ------------------------------------------------------------------------------
+# 9. Supplemented TikTok & ByteDance Overseas Apps (补充海外应用与新域)
+# ------------------------------------------------------------------------------
+DOMAIN-SUFFIX,tiktok.app
+DOMAIN-SUFFIX,tiktokapi.com
+DOMAIN-SUFFIX,tiktokw.com
+DOMAIN-SUFFIX,capcut.ai
+DOMAIN-SUFFIX,trae.com
+DOMAIN-SUFFIX,ciciai.com
+DOMAIN-SUFFIX,cici.com
+DOMAIN-SUFFIX,dola.com
+DOMAIN-SUFFIX,gauth.com
+DOMAIN-SUFFIX,larkoffice.com

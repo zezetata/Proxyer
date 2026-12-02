@@ -1,46 +1,59 @@
 # ==============================================================================
-# NAME: OpenAI, ChatGPT & Codex Complete Rule-Set (OpenAI.list)
+# NAME: OpenAI, ChatGPT, Sora & Codex Complete Rule-Set (OpenAI.list)
 # DESCRIPTION: Covers ChatGPT Web/App, OpenAI API, Codex CLI, Playground,
-#              Sora, Realtime API, Auth0, Telemetry/Analytics & ASN/IPs.
-# UPDATED: 2026-10
+#              Sora, Realtime API (LiveKit), Auth0, Arkose Labs, Telemetry & ASN.
+# UPDATED: 2026-12
 # USAGE IN SURGE (Surge.conf):
-#   RULE-SET,OpenAI.list,OpenAI,extended-matching
+#   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/OpenAI.list,"💬 OpenAI",extended-matching
 # ==============================================================================
 
 # ------------------------------------------------------------------------------
-# 1. Core OpenAI & ChatGPT Domains (核心主站、API 与官方短链)
+# 1. Core OpenAI, ChatGPT & Sora Domains (核心主站、API、静态资源与官方短链)
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openai.net
+DOMAIN-SUFFIX,openai.ai
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,chatgpt.ai
+DOMAIN-SUFFIX,chat.com
+DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 
 # ------------------------------------------------------------------------------
-# 2. Explicit Key Endpoints (核心 API、后台、认证与静态资源显式声明)
+# 2. Authentication, Bot Challenge & CDN Endpoints (登录鉴权、人机验证与加速网关)
 # ------------------------------------------------------------------------------
-# API & Developer Console / Playground
-DOMAIN,sora.com
-DOMAIN,www.sora.com
-
-# Auth0 Authentication (OpenAI 统一登录与账号鉴权中心)
 DOMAIN-SUFFIX,auth0.com
-DOMAIN,openai-sso.auth0.com
+DOMAIN-SUFFIX,identrust.com
+DOMAIN,openai-api.arkoselabs.com
+DOMAIN,client-api.arkoselabs.com
+DOMAIN,chat.openai.com.cdn.cloudflare.net
 
 # ------------------------------------------------------------------------------
-# 3. Realtime API, WebSockets & Experimental Endpoints (实时语音、实时 API 与 Codex 终端通道)
+# 3. Realtime Voice, WebSockets & Async Endpoints (实时语音 LiveKit、长连接与 Codex 通道)
 # ------------------------------------------------------------------------------
-DOMAIN,chatgpt-async.com
+DOMAIN-SUFFIX,chatgpt-async.com
+DOMAIN-SUFFIX,chatgpt.livekit.cloud
+DOMAIN-SUFFIX,turn.livekit.cloud
+DOMAIN-SUFFIX,host.livekit.cloud
 
 # ------------------------------------------------------------------------------
-# 4. Telemetry, Analytics & Feature Flags (遥测、统计与客户端风控校验 - 建议保留)
+# 4. Telemetry, Feature Flags & Support Widgets (遥测、特性开关与客户端风控校验)
 # ------------------------------------------------------------------------------
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,events.statsigapi.net
 DOMAIN,config.statsig.com
+DOMAIN,featuregates.org
+DOMAIN,prodregistryv2.org
+DOMAIN,api-iam.intercom.io
+DOMAIN,widget.intercom.io
+DOMAIN,js.intercomcdn.com
 
 # ------------------------------------------------------------------------------
 # 5. Process & Client User-Agent Rules (macOS / Windows 客户端与 CLI 进程匹配)
+# 注：默认注释，避免 codex CLI 的本地 localhost / MCP 请求被强制转发至代理
 # ------------------------------------------------------------------------------
 # USER-AGENT,ChatGPT*
 # USER-AGENT,*chatgpt*
