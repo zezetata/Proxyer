@@ -2,7 +2,7 @@
 # NAME: Microsoft Complete Ecosystem Rule-Set (Microsoft.list)
 # DESCRIPTION: Covers Microsoft Core, Copilot/AI, Microsoft 365 (Office/OneDrive/
 #              Teams/Outlook), Azure, GitHub/VSCode/DevTools, Xbox, LinkedIn & ASN.
-# UPDATED: 2026-12
+# UPDATED: 2026-12-11
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,Microsoft.list,Microsoft,extended-matching
 # ==============================================================================
@@ -25,12 +25,10 @@ DOMAIN-SUFFIX,xbox
 # 2. Microsoft Copilot & AI Ecosystem (Copilot、Designer 与微软 AI 助手生态)
 # 注：Copilot 对中国大陆及香港 IP 严格锁区，若合并使用请确保策略组指向美/日/新节点，
 #     或在主配置中将以下几条 AI 域名优先指向你的 AI 策略组。
+DOMAIN-SUFFIX,copilot.ai
+DOMAIN-SUFFIX,copilot.com
+DOMAIN-SUFFIX,microsoft.ai
 # ------------------------------------------------------------------------------
-DOMAIN-SUFFIX,copilot.microsoft.com
-DOMAIN,copilot.cloud.microsoft
-DOMAIN,designer.microsoft.com
-DOMAIN,sydney.bing.com
-DOMAIN,edgeservices.bing.com
 DOMAIN-SUFFIX,bingapis.com
 
 # ------------------------------------------------------------------------------
@@ -58,26 +56,20 @@ DOMAIN-SUFFIX,1drv.ms
 # ------------------------------------------------------------------------------
 # 4. Microsoft 365, Office, OneDrive, Teams & Outlook (办公套件、云盘、邮件与协作)
 # ------------------------------------------------------------------------------
-DOMAIN-SUFFIX,cloud.microsoft
 DOMAIN-SUFFIX,office.com
 DOMAIN-SUFFIX,office.net
 DOMAIN-SUFFIX,office365.com
-DOMAIN-SUFFIX,office.live.com
 DOMAIN-SUFFIX,onenote.com
 DOMAIN-SUFFIX,onenote.net
 DOMAIN-SUFFIX,onedrive.com
-DOMAIN-SUFFIX,onedrive.live.com
 DOMAIN-SUFFIX,1drv.com
 DOMAIN-SUFFIX,sharepoint.com
 DOMAIN-SUFFIX,sharepointonline.com
 DOMAIN-SUFFIX,svc.ms
 DOMAIN-SUFFIX,outlook.com
-DOMAIN-SUFFIX,outlook.live.com
 DOMAIN-SUFFIX,hotmail.com
 DOMAIN-SUFFIX,outlookmobile.com
 DOMAIN-SUFFIX,acompli.net
-DOMAIN-SUFFIX,teams.microsoft.com
-DOMAIN-SUFFIX,teams.live.com
 DOMAIN-SUFFIX,skype.com
 DOMAIN-SUFFIX,skypeassets.com
 DOMAIN-SUFFIX,skypedata.akadns.net
@@ -90,6 +82,9 @@ DOMAIN-SUFFIX,powerbi.com
 DOMAIN-SUFFIX,powerapps.com
 DOMAIN-SUFFIX,powerautomate.com
 DOMAIN-SUFFIX,dynamics.com
+DOMAIN-SUFFIX,microsoft365.com
+DOMAIN-SUFFIX,powerplatform.com
+DOMAIN-SUFFIX,clipchamp.com
 
 # ------------------------------------------------------------------------------
 # 5. Bing Search, Edge Browser & MSN (必应搜索、Edge 浏览器同步/插件与资讯)
@@ -98,8 +93,8 @@ DOMAIN-SUFFIX,bing.com
 DOMAIN-SUFFIX,bing.net
 DOMAIN-SUFFIX,msn.com
 DOMAIN-SUFFIX,microsoftedge.com
-DOMAIN-SUFFIX,edge.microsoft.com
 DOMAIN-SUFFIX,msedge.net
+DOMAIN-SUFFIX,edge.surf
 
 # ------------------------------------------------------------------------------
 # 6. Developer Tools, VS Code, .NET, TypeScript & NuGet (开发者工具、VS Code 与开源生态)
@@ -109,8 +104,6 @@ DOMAIN-SUFFIX,vscode.dev
 DOMAIN-SUFFIX,vscode-cdn.net
 DOMAIN-SUFFIX,vscode-unpkg.net
 DOMAIN-SUFFIX,vsassets.io
-DOMAIN-SUFFIX,gallerycdn.vsassets.io
-DOMAIN-SUFFIX,dotnet.microsoft.com
 DOMAIN-SUFFIX,nuget.org
 DOMAIN-SUFFIX,typescriptlang.org
 DOMAIN-SUFFIX,playwright.dev
@@ -139,6 +132,13 @@ DOMAIN-SUFFIX,ghcr.io
 DOMAIN-SUFFIX,git.io
 DOMAIN-SUFFIX,myoctocat.com
 DOMAIN-SUFFIX,opensource.guide
+DOMAIN-SUFFIX,github.ai
+DOMAIN-SUFFIX,github.net
+DOMAIN-SUFFIX,githubpreview.dev
+DOMAIN-SUFFIX,ghe.com
+DOMAIN,repo.new
+DOMAIN,github.new
+DOMAIN,gist.new
 
 # ------------------------------------------------------------------------------
 # 8. Microsoft Azure Cloud Platform (Azure 云平台、CDN、容器与对象存储)
@@ -169,16 +169,11 @@ DOMAIN-SUFFIX,windowsazure.com
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,windows.com
 DOMAIN-SUFFIX,windowsupdate.com
-DOMAIN-SUFFIX,update.microsoft.com
 DOMAIN-SUFFIX,microsoftstore.com
-DOMAIN-SUFFIX,mp.microsoft.com
 DOMAIN-SUFFIX,s-microsoft.com
 DOMAIN-SUFFIX,statics-marketingsites-wcus-ms-com.akamaized.net
-DOMAIN-SUFFIX,visualwebsiteoptimizer.com
 DOMAIN-SUFFIX,applicationinsights.io
 DOMAIN-SUFFIX,applicationinsights.net
-DOMAIN-SUFFIX,aria.microsoft.com
-DOMAIN-SUFFIX,events.data.microsoft.com
 
 # ------------------------------------------------------------------------------
 # 10. Xbox, Gaming, Mojang & Activision Blizzard (游戏生态、Xbox Live 与 Minecraft)
@@ -206,6 +201,8 @@ DOMAIN-SUFFIX,minecraft.net
 DOMAIN-SUFFIX,minecraftshop.com
 DOMAIN-SUFFIX,mojang.com
 DOMAIN-SUFFIX,bethesda.net
+DOMAIN-SUFFIX,activisionblizzard.com
+DOMAIN-SUFFIX,callofduty.com
 
 # ------------------------------------------------------------------------------
 # 11. LinkedIn Ecosystem (领英职场社交与静态资源)
@@ -229,17 +226,3 @@ PROCESS-NAME,Code
 PROCESS-NAME,Code Helper
 IP-ASN,8075,no-resolve
 IP-ASN,8068,no-resolve
-
-# ------------------------------------------------------------------------------
-# 13. Supplemented Microsoft Copilot, GitHub, M365 & Gaming (补充新域与生态)
-# ------------------------------------------------------------------------------
-DOMAIN-SUFFIX,copilot.ai
-DOMAIN-SUFFIX,github.ai
-DOMAIN-SUFFIX,github.net
-DOMAIN-SUFFIX,githubpreview.dev
-DOMAIN-SUFFIX,microsoft365.com
-DOMAIN-SUFFIX,powerplatform.com
-DOMAIN-SUFFIX,clipchamp.com
-DOMAIN-SUFFIX,edge.surf
-DOMAIN-SUFFIX,activisionblizzard.com
-DOMAIN-SUFFIX,callofduty.com

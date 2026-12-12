@@ -2,7 +2,7 @@
 # NAME: Telegram Complete Ecosystem Rule-Set (Telegram.list)
 # DESCRIPTION: Covers Telegram Core, MTProto Data Centers (DC1-DC5), Web/Clients,
 #              Media CDNs, Telegraph, Fragment/TON Ecosystem, Processes & ASNs.
-# UPDATED: 2026-12
+# UPDATED: 2026-12-11
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/Telegram.list,"✈️ Telegram",extended-matching
 # ==============================================================================
@@ -38,14 +38,18 @@ DOMAIN-SUFFIX,legra.ph
 DOMAIN-SUFFIX,graph.org
 
 # ------------------------------------------------------------------------------
-# 4. Fragment, Username/Number Auctions, Ads & TON Ecosystem (拍卖平台、钱包与小程序)
+# 4. Fragment, Username/Number Auctions, Analytics & TON Ecosystem (拍卖、统计与 TON)
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,comments.app
 DOMAIN-SUFFIX,quiz.directory
+DOMAIN-SUFFIX,tgstat.com
+DOMAIN-SUFFIX,tgstat.ru
 DOMAIN-SUFFIX,ton.org
 DOMAIN-SUFFIX,ton.app
 DOMAIN-SUFFIX,toncoin.org
+DOMAIN-SUFFIX,tonapi.io
+DOMAIN-SUFFIX,tonviewer.com
 DOMAIN-SUFFIX,wallet.tg
 DOMAIN-SUFFIX,tonkeeper.com
 
@@ -76,9 +80,9 @@ PROCESS-NAME,AyuGram
 
 # ------------------------------------------------------------------------------
 # 7. Telegram MTProto Data Centers (DC1 - DC5) Core IPv4 & IPv6 Blocks (完整核心 IP 段)
-# 极其重要：Telegram 客户端绝大部分聊天、图片、语音通话直接通过 MTProto 协议连接裸 IP，
-#           不发起任何 DNS 域名请求，以下为官方全量 DC1-DC5 IPv4/IPv6 段。
+# Official feed: https://core.telegram.org/resources/cidr.txt
 # ------------------------------------------------------------------------------
+# BEGIN AUTO-SYNC:TELEGRAM_OFFICIAL_CIDRS
 IP-CIDR,91.105.192.0/23,no-resolve
 IP-CIDR,91.108.4.0/22,no-resolve
 IP-CIDR,91.108.8.0/22,no-resolve
@@ -86,17 +90,19 @@ IP-CIDR,91.108.12.0/22,no-resolve
 IP-CIDR,91.108.16.0/22,no-resolve
 IP-CIDR,91.108.20.0/22,no-resolve
 IP-CIDR,91.108.56.0/22,no-resolve
-IP-CIDR,95.161.64.0/20,no-resolve
-IP-CIDR,109.239.140.0/24,no-resolve
-IP-CIDR,139.59.210.98/32,no-resolve
 IP-CIDR,149.154.160.0/20,no-resolve
 IP-CIDR,185.76.151.0/24,no-resolve
-IP-CIDR,196.55.216.167/32,no-resolve
-IP-CIDR,205.172.60.0/22,no-resolve
 IP-CIDR6,2001:67c:4e8::/48,no-resolve
 IP-CIDR6,2001:b28:f23c::/47,no-resolve
 IP-CIDR6,2001:b28:f23f::/48,no-resolve
 IP-CIDR6,2a0a:f280::/32,no-resolve
+# END AUTO-SYNC:TELEGRAM_OFFICIAL_CIDRS
+# Additional Telegram / DC Legacy & Edge IP Blocks
+IP-CIDR,95.161.64.0/20,no-resolve
+IP-CIDR,109.239.140.0/24,no-resolve
+IP-CIDR,139.59.210.98/32,no-resolve
+IP-CIDR,196.55.216.167/32,no-resolve
+IP-CIDR,205.172.60.0/22,no-resolve
 
 # ------------------------------------------------------------------------------
 # 8. Telegram Official ASNs (Telegram 全球五大官方自治系统号兜底)

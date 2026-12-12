@@ -5,7 +5,7 @@
 #              streaming, gaming, domestic AI/LLMs, direct mirrors & PT sites.
 #              Note: Since DOMAIN-SUFFIX,cn is declared in Section 1, redundant
 #              *.cn / *.com.cn entries are omitted to maximize Surge efficiency.
-# UPDATED: 2026-12
+# UPDATED: 2026-12-11
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/China.list,DIRECT
 # ==============================================================================
@@ -322,6 +322,8 @@ DOMAIN-SUFFIX,zijieimg.com
 DOMAIN-SUFFIX,zijieurl.com
 DOMAIN-SUFFIX,zjbyte.com
 DOMAIN-SUFFIX,zjcdn.com
+DOMAIN-SUFFIX,volcengine.net
+DOMAIN-SUFFIX,feishu.net
 
 # ------------------------------------------------------------------------------
 # 5. Baidu Ecosystem (百度搜索、百度网盘、爱奇艺、百度智能云与萝卜快跑)
@@ -723,6 +725,19 @@ DOMAIN-SUFFIX,xmcdn.com
 DOMAIN-SUFFIX,xyzcdn.net
 DOMAIN-SUFFIX,yy.com
 DOMAIN-SUFFIX,yystatic.com
+DOMAIN-SUFFIX,bilibili.com
+DOMAIN-SUFFIX,bilibili.tv
+DOMAIN-SUFFIX,bilivideo.com
+DOMAIN-SUFFIX,bilivideo.net
+DOMAIN-SUFFIX,biliapi.com
+DOMAIN-SUFFIX,biliapi.net
+DOMAIN-SUFFIX,biligame.com
+DOMAIN-SUFFIX,biligame.net
+DOMAIN-SUFFIX,hdslb.com
+DOMAIN-SUFFIX,acgvideo.com
+DOMAIN-SUFFIX,b23.tv
+DOMAIN-SUFFIX,im9.com
+DOMAIN-SUFFIX,igetget.com
 
 # ------------------------------------------------------------------------------
 # 11. Domestic Gaming Studios & Platforms (米哈游、鹰角、库洛、莉莉丝、叠纸、TapTap、完美、西山居)
@@ -856,6 +871,7 @@ DOMAIN-SUFFIX,sm.ms
 DOMAIN-SUFFIX,testerhome.com
 DOMAIN-SUFFIX,tower.im
 DOMAIN-SUFFIX,wolai.com
+DOMAIN-SUFFIX,cnb.cool
 
 # ------------------------------------------------------------------------------
 # 13. Domestic AI & LLM Services (深度求索 DeepSeek、Kimi、智谱、百川、MiniMax、阶跃、讯飞、硅基流动)
@@ -881,6 +897,20 @@ DOMAIN-SUFFIX,tiamat.world
 DOMAIN-SUFFIX,vidu.studio
 DOMAIN-SUFFIX,yi.com
 DOMAIN-SUFFIX,zhipuai.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
+DOMAIN-SUFFIX,tongyi.com
+DOMAIN-SUFFIX,dashscope.com
+DOMAIN-SUFFIX,modelscope.ai
+DOMAIN-SUFFIX,moonshot.ai
+DOMAIN-SUFFIX,kimi.ai
+DOMAIN-SUFFIX,z.ai
+DOMAIN-SUFFIX,siliconflow.com
+DOMAIN-SUFFIX,minimax.chat
+DOMAIN-SUFFIX,minimaxi.com
+DOMAIN-SUFFIX,hailuoai.video
+DOMAIN-SUFFIX,klingai.net
+DOMAIN-SUFFIX,vidu.com
 
 # ------------------------------------------------------------------------------
 # 14. Banking, Securities, Insurance & Fintech (国内各大银行、银联、券商与金融直连)
@@ -932,7 +962,6 @@ DOMAIN-SUFFIX,dida365.com
 DOMAIN-SUFFIX,eudic.net
 DOMAIN-SUFFIX,fenbi.com
 DOMAIN-SUFFIX,frdic.com
-DOMAIN-SUFFIX,gandi.net
 DOMAIN-SUFFIX,hujiang.com
 DOMAIN-SUFFIX,ip138.com
 DOMAIN-SUFFIX,ipip.net
@@ -952,6 +981,18 @@ DOMAIN,origin-a.akamaihd.net
 DOMAIN,ip.istatmenus.app
 DOMAIN,sms.imagetasks.com
 DOMAIN,speedtest.macpaw.com
+DOMAIN-SUFFIX,hf-mirror.com
+DOMAIN-SUFFIX,npmmirror.com
+DOMAIN-SUFFIX,cnpmjs.org
+DOMAIN-SUFFIX,ustclug.org
+DOMAIN-SUFFIX,123pan.com
+DOMAIN-SUFFIX,115.com
+DOMAIN-SUFFIX,115cdn.com
+DOMAIN-SUFFIX,ctfile.com
+DOMAIN-SUFFIX,lanzoui.com
+DOMAIN-SUFFIX,lanzoux.com
+DOMAIN-SUFFIX,lanzn.com
+DOMAIN-SUFFIX,cowtransfer.com
 
 # ------------------------------------------------------------------------------
 # 16. Private Trackers (PT 站点强制直连防封号)
@@ -1006,34 +1047,3 @@ DOMAIN-SUFFIX,springsunday.net
 DOMAIN-SUFFIX,tjupt.org
 DOMAIN-SUFFIX,totheglory.im
 DOMAIN-SUFFIX,u2.dmhy.org
-
-# ------------------------------------------------------------------------------
-# 17. Bilibili & Supplemented Domestic AI / Cloud Services (B站与国产 AI 非 .cn 域名)
-# ------------------------------------------------------------------------------
-DOMAIN-SUFFIX,bilibili.com
-DOMAIN-SUFFIX,bilibili.tv
-DOMAIN-SUFFIX,bilivideo.com
-DOMAIN-SUFFIX,bilivideo.net
-DOMAIN-SUFFIX,biliapi.com
-DOMAIN-SUFFIX,biliapi.net
-DOMAIN-SUFFIX,biligame.com
-DOMAIN-SUFFIX,biligame.net
-DOMAIN-SUFFIX,hdslb.com
-DOMAIN-SUFFIX,acgvideo.com
-DOMAIN-SUFFIX,b23.tv
-DOMAIN-SUFFIX,im9.com
-DOMAIN-SUFFIX,qwen.ai
-DOMAIN-SUFFIX,qwenlm.ai
-DOMAIN-SUFFIX,tongyi.com
-DOMAIN-SUFFIX,dashscope.com
-DOMAIN-SUFFIX,modelscope.ai
-DOMAIN-SUFFIX,moonshot.ai
-DOMAIN-SUFFIX,z.ai
-DOMAIN-SUFFIX,siliconflow.com
-DOMAIN-SUFFIX,minimax.chat
-DOMAIN-SUFFIX,minimaxi.com
-DOMAIN-SUFFIX,hailuoai.video
-DOMAIN-SUFFIX,klingai.net
-DOMAIN-SUFFIX,vidu.com
-DOMAIN-SUFFIX,volcengine.net
-DOMAIN-SUFFIX,feishu.net

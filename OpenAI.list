@@ -1,19 +1,22 @@
 # ==============================================================================
 # NAME: OpenAI, ChatGPT, Sora & Codex Complete Rule-Set (OpenAI.list)
-# DESCRIPTION: Covers ChatGPT Web/App, OpenAI API, Codex CLI, Playground,
-#              Sora, Realtime API (LiveKit), Auth0, Arkose Labs, Telemetry & ASN.
-# UPDATED: 2026-12
+# DESCRIPTION: Covers ChatGPT Web/App, OpenAI API, Codex CLI/Web, Playground,
+#              Sora, Realtime Voice (LiveKit & UDP 3478), Auth0/WorkOS SSO,
+#              Arkose Labs, oaistatsig, Telemetry & Official ASN.
+# UPDATED: 2026-12-11
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/OpenAI.list,"💬 OpenAI",extended-matching
 # ==============================================================================
 
 # ------------------------------------------------------------------------------
-# 1. Core OpenAI, ChatGPT & Sora Domains (核心主站、API、静态资源与官方短链)
+# 1. Core OpenAI, ChatGPT, Sora & Voice Domains (核心主站、API、静态资源与官方短链)
+# 注：ws.chatgpt.com 与 chatgpt.com 的 WebSocket (wss://) 通道均已由 chatgpt.com 覆盖
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openai.net
 DOMAIN-SUFFIX,openai.ai
+DOMAIN-SUFFIX,openai.fm
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,chatgpt.ai
 DOMAIN-SUFFIX,chat.com
@@ -21,15 +24,27 @@ DOMAIN-SUFFIX,ai.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,openaimerge.com
 
 # ------------------------------------------------------------------------------
-# 2. Authentication, Bot Challenge & CDN Endpoints (登录鉴权、人机验证与加速网关)
+# 2. Authentication, Enterprise SSO, Bot Challenge & Static CDNs (登录鉴权、人机验证与加速网关)
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,identrust.com
+DOMAIN-SUFFIX,workoscdn.com
+DOMAIN,cdn.workos.com
+DOMAIN,forwarder.workos.com
+DOMAIN,frontend-apps-multi-region.workos.com
+DOMAIN,setup.workos.com
+DOMAIN,workos.imgix.net
 DOMAIN,openai-api.arkoselabs.com
 DOMAIN,client-api.arkoselabs.com
 DOMAIN,chat.openai.com.cdn.cloudflare.net
+DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+DOMAIN,openaicomproductionae4b.blob.core.windows.net
+DOMAIN,production-openaicom-storage.azureedge.net
+DOMAIN,openaiapi-site.azureedge.net
+DOMAIN,openaicom.imgix.net
 
 # ------------------------------------------------------------------------------
 # 3. Realtime Voice, WebSockets & Async Endpoints (实时语音 LiveKit、长连接与 Codex 通道)
@@ -42,7 +57,10 @@ DOMAIN-SUFFIX,host.livekit.cloud
 # ------------------------------------------------------------------------------
 # 4. Telemetry, Feature Flags & Support Widgets (遥测、特性开关与客户端风控校验)
 # ------------------------------------------------------------------------------
+DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN,o33249.ingest.sentry.io
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN,events.statsigapi.net
 DOMAIN,config.statsig.com
 DOMAIN,featuregates.org

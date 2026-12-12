@@ -2,9 +2,10 @@
 # NAME: Apple News & Apple News+ Complete Rule-Set (AppleNews+.list)
 # DESCRIPTION: Covers Apple News, Apple News+ Audio/Magazines, Sports Events,
 #              Puzzles, Region Configuration, iCloud Gateway & Client Processes.
-# UPDATED: 2026-12
+# UPDATED: 2026-12-11
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/AppleNews+.list,"📰 Apple News+",extended-matching
+#   # 注：请置于 USA_SERVICE.list 之前，确保 bag/fpinit.itunes.apple.com 优先命中本规则集
 # ==============================================================================
 
 # ------------------------------------------------------------------------------

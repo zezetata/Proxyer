@@ -2,7 +2,7 @@
 # NAME: Cloudflare Complete Ecosystem Rule-Set (Cloudflare.list)
 # DESCRIPTION: Covers Cloudflare Dashboard/API, WARP+, 1.1.1.1, Zero Trust /
 #              Access, Tunnel, Workers / Pages (*.pages.dev), R2, Turnstile & ASN.
-# UPDATED: 2026-12
+# UPDATED: 2026-12-11
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/Cloudflare.list,"☁️ Cloudflare",extended-matching
 # ==============================================================================
@@ -28,14 +28,15 @@ DOMAIN-SUFFIX,cloudflareapps.com
 DOMAIN-SUFFIX,cloudflareinsights.com
 DOMAIN-SUFFIX,cloudflarestream.com
 DOMAIN-SUFFIX,cloudflareresearch.com
+DOMAIN-SUFFIX,cloudflarestatus.com
 DOMAIN-SUFFIX,videodelivery.net
 DOMAIN-SUFFIX,every1dns.net
 
 # ------------------------------------------------------------------------------
 # 3. WARP+, 1.1.1.1 DNS, Zero Trust & Cloudflare Tunnel (WARP、零信任与内网穿透)
+# 注：one.one.one.one 已由 one.one 覆盖；dns.cloudflare.com 已由 cloudflare.com 覆盖
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,one.one
-DOMAIN-SUFFIX,one.one.one.one
 DOMAIN-SUFFIX,warp.plus
 DOMAIN-SUFFIX,cloudflarewarp.com
 DOMAIN-SUFFIX,cloudflare-dns.com
@@ -47,12 +48,12 @@ DOMAIN-SUFFIX,cfargotunnel.com
 DOMAIN-SUFFIX,cftunnel.com
 DOMAIN-SUFFIX,trycloudflare.com
 DOMAIN-SUFFIX,argotunnel.com
-DOMAIN,dns.cloudflare.com
 
 # ------------------------------------------------------------------------------
 # 4. Workers, Pages, R2, KV & Serverless Infra (无服务器计算、静态托管与边缘存储)
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,workers.dev
+DOMAIN,workers.new
 DOMAIN-SUFFIX,pages.dev
 DOMAIN-SUFFIX,pages.app
 DOMAIN-SUFFIX,r2.dev
@@ -81,9 +82,11 @@ PROCESS-NAME,warp-cli
 
 # ------------------------------------------------------------------------------
 # 7. Cloudflare Official ASNs & Complete Anycast IP Blocks (官方自治系统号与完整 IP 段)
+# Source: https://www.cloudflare.com/ips-v4 & https://www.cloudflare.com/ips-v6
 # ------------------------------------------------------------------------------
-IP-CIDR,1.1.1.1/32,no-resolve
+# BEGIN AUTO-SYNC:CLOUDFLARE_IPS
 IP-CIDR,1.0.0.1/32,no-resolve
+IP-CIDR,1.1.1.1/32,no-resolve
 IP-CIDR,103.21.244.0/22,no-resolve
 IP-CIDR,103.22.200.0/22,no-resolve
 IP-CIDR,103.31.4.0/22,no-resolve
@@ -106,4 +109,5 @@ IP-CIDR6,2606:4700::/32,no-resolve
 IP-CIDR6,2803:f800::/32,no-resolve
 IP-CIDR6,2a06:98c0::/29,no-resolve
 IP-CIDR6,2c0f:f248::/32,no-resolve
+# END AUTO-SYNC:CLOUDFLARE_IPS
 IP-ASN,13335,no-resolve

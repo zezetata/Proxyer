@@ -7,7 +7,7 @@
 #              Strictly excludes China Mainland AI (in China.list) and dedicated
 #              brand lists (Google, OpenAI, Anthropic, Meta, Microsoft, Amazon,
 #              X/xAI/Grok/Cursor & HuggingFace).
-# UPDATED: 2026-12
+# UPDATED: 2026-12-11
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/AGI.list,"💥 AGI",extended-matching
 # ==============================================================================
@@ -88,6 +88,7 @@ DOMAIN-SUFFIX,fal.run
 DOMAIN-SUFFIX,fal.media
 DOMAIN-SUFFIX,fal-cdn.net
 DOMAIN-SUFFIX,baseten.co
+DOMAIN-SUFFIX,baseten.com
 DOMAIN-SUFFIX,modal.com
 DOMAIN-SUFFIX,modal.run
 DOMAIN-SUFFIX,anyscale.com
@@ -131,6 +132,7 @@ DOMAIN-SUFFIX,mosaicml.com
 # > Local LLM Runners & Serving Frameworks (Ollama / LM Studio / Jan / vLLM / SGLang / BentoML)
 DOMAIN-SUFFIX,ollama.com
 DOMAIN-SUFFIX,ollama.ai
+DOMAIN-SUFFIX,ollama.org
 DOMAIN-SUFFIX,lmstudio.ai
 DOMAIN-SUFFIX,jan.ai
 DOMAIN-SUFFIX,gpt4all.io
@@ -138,6 +140,7 @@ DOMAIN-SUFFIX,nomic.ai
 DOMAIN-SUFFIX,msty.app
 DOMAIN-SUFFIX,anythingllm.com
 DOMAIN-SUFFIX,openwebui.com
+DOMAIN-SUFFIX,openwebui.org
 DOMAIN-SUFFIX,vllm.ai
 DOMAIN-SUFFIX,sglang.ai
 DOMAIN-SUFFIX,bentoml.com
@@ -192,6 +195,7 @@ DOMAIN-SUFFIX,exa.ai
 DOMAIN-SUFFIX,metaphor.systems
 DOMAIN-SUFFIX,tavily.com
 DOMAIN-SUFFIX,firecrawl.dev
+DOMAIN-SUFFIX,firecrawl.com
 DOMAIN-SUFFIX,mendable.ai
 DOMAIN-SUFFIX,jina.ai
 DOMAIN-SUFFIX,browserbase.com
@@ -263,6 +267,7 @@ DOMAIN-SUFFIX,exafunction.com
 # > Cognition / Devin (全自主 AI 软件工程师全栈)
 DOMAIN-SUFFIX,devin.ai
 DOMAIN-SUFFIX,cognition.ai
+DOMAIN-SUFFIX,cognition.dev
 DOMAIN-SUFFIX,cognition-labs.com
 
 # > Vercel v0, Bolt.new, Lovable, Replit & Tempo (AI 一键全栈应用生成与云端沙盒)
@@ -331,12 +336,14 @@ DOMAIN-SUFFIX,daytona.io
 DOMAIN-SUFFIX,coze.com
 DOMAIN-SUFFIX,dify.ai
 DOMAIN-SUFFIX,dify.dev
+DOMAIN-SUFFIX,dify.cloud
 DOMAIN-SUFFIX,flowiseai.com
 DOMAIN-SUFFIX,langflow.org
 DOMAIN-SUFFIX,n8n.io
 DOMAIN-SUFFIX,n8n.cloud
 DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,langchain.dev
+DOMAIN-SUFFIX,langchain.ai
 DOMAIN-SUFFIX,langsmith.com
 DOMAIN-SUFFIX,llamaindex.ai
 DOMAIN-SUFFIX,llamacloud.com
@@ -375,6 +382,7 @@ DOMAIN-SUFFIX,helicone.ai
 DOMAIN-SUFFIX,braintrust.dev
 DOMAIN-SUFFIX,braintrustdata.com
 DOMAIN-SUFFIX,wandb.ai
+DOMAIN-SUFFIX,wandb.com
 DOMAIN-SUFFIX,weightsandbiases.com
 DOMAIN-SUFFIX,arize.com
 DOMAIN-SUFFIX,literalai.com
@@ -391,6 +399,7 @@ DOMAIN-SUFFIX,rungalileo.io
 DOMAIN-SUFFIX,lakera.ai
 DOMAIN-SUFFIX,guardrailsai.com
 DOMAIN-SUFFIX,scale.com
+DOMAIN-SUFFIX,scale.ai
 DOMAIN-SUFFIX,remotasks.com
 DOMAIN-SUFFIX,outlier.ai
 DOMAIN-SUFFIX,surgehq.ai
@@ -587,7 +596,9 @@ DOMAIN-SUFFIX,notion-static.com
 DOMAIN-SUFFIX,newnotion.com
 DOMAIN-SUFFIX,makenotion.com
 DOMAIN-SUFFIX,linear.app
+DOMAIN,linear.new
 DOMAIN-SUFFIX,gamma.app
+DOMAIN-SUFFIX,gamma.site
 DOMAIN-SUFFIX,tome.app
 DOMAIN-SUFFIX,beautiful.ai
 DOMAIN-SUFFIX,pitch.com
@@ -652,7 +663,6 @@ DOMAIN-SUFFIX,novelai.net
 DOMAIN-SUFFIX,sider.ai
 DOMAIN-SUFFIX,wiseone.io
 DOMAIN-SUFFIX,monica.im
-DOMAIN-SUFFIX,monica.cn
 DOMAIN-SUFFIX,maxai.me
 DOMAIN-SUFFIX,harpa.ai
 DOMAIN-SUFFIX,merlin.foyer.work
@@ -694,6 +704,7 @@ DOMAIN-SUFFIX,prodregistryv2.org
 DOMAIN-SUFFIX,growthbook.io
 DOMAIN-SUFFIX,posthog.com
 DOMAIN-SUFFIX,sentry.io
+DOMAIN-SUFFIX,sentry-cdn.com
 DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,intercom.com

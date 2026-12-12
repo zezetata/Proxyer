@@ -2,7 +2,7 @@
 # NAME: Meta Complete Ecosystem Rule-Set (Meta.list)
 # DESCRIPTION: Covers Meta AI / Llama, Facebook, Instagram, Threads, WhatsApp,
 #              Messenger, Quest/VR (Oculus), Open Source Frameworks & ASN/IPs.
-# UPDATED: 2026-12
+# UPDATED: 2026-12-11
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,Meta.list,Meta,extended-matching
 # ==============================================================================
@@ -20,13 +20,13 @@ DOMAIN-SUFFIX,facebook-dns.com
 DOMAIN-SUFFIX,metaenterprise.com
 DOMAIN-SUFFIX,metastatus.com
 DOMAIN-SUFFIX,atscaleconference.com
+DOMAIN-SUFFIX,meta.org
 
 # ------------------------------------------------------------------------------
 # 2. Meta AI, Llama & Generative AI Ecosystem (Meta AI 大模型与人工智能平台)
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,llama.com
-DOMAIN,audiocraft.metademolab.com
 DOMAIN-SUFFIX,metademolab.com
 DOMAIN-SUFFIX,wit.ai
 
@@ -50,6 +50,10 @@ DOMAIN-SUFFIX,rocksdb.org
 # 收敛匹配全球 Facebook 国家后缀 (如 facebook.co.uk, facebook.com.hk 等，零冗余)
 DOMAIN-KEYWORD,.facebook.
 DOMAIN-KEYWORD,fbcdn
+DOMAIN-SUFFIX,facebookmail.com
+DOMAIN-SUFFIX,fb.audio
+DOMAIN-SUFFIX,messenger.net
+DOMAIN-SUFFIX,workplace.com
 
 # ------------------------------------------------------------------------------
 # 4. Instagram & Threads (Instagram 图片视频社区与 Threads 社交网络)
@@ -63,6 +67,8 @@ DOMAIN-SUFFIX,igtv.com
 DOMAIN-SUFFIX,instagr.am
 DOMAIN-SUFFIX,threads.net
 DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,instagram.net
+DOMAIN-SUFFIX,ig.com
 
 # ------------------------------------------------------------------------------
 # 5. WhatsApp & Business Messaging (WhatsApp 即时通讯与音视频通话网络)
@@ -73,16 +79,6 @@ DOMAIN-SUFFIX,whatsapp.biz
 DOMAIN-SUFFIX,whatsapp.org
 DOMAIN-SUFFIX,whatsapp.tv
 DOMAIN-SUFFIX,wa.me
-DOMAIN,graph.whatsapp.com
-DOMAIN,web.whatsapp.com
-DOMAIN,w1.web.whatsapp.com
-DOMAIN,w2.web.whatsapp.com
-DOMAIN,w3.web.whatsapp.com
-DOMAIN,w4.web.whatsapp.com
-DOMAIN,w5.web.whatsapp.com
-DOMAIN,w6.web.whatsapp.com
-DOMAIN,w7.web.whatsapp.com
-DOMAIN,w8.web.whatsapp.com
 
 # ------------------------------------------------------------------------------
 # 6. Meta Quest, Horizon Worlds, Oculus & Ray-Ban Meta (VR/MR 硬件、应用商店与智能眼镜)
@@ -92,6 +88,8 @@ DOMAIN-SUFFIX,oculuscdn.com
 DOMAIN-SUFFIX,oculusrift.com
 DOMAIN-SUFFIX,oculusvr.com
 DOMAIN-SUFFIX,powersunitedvr.com
+DOMAIN-SUFFIX,metaquest.com
+DOMAIN-SUFFIX,oculusforbusiness.com
 
 # ------------------------------------------------------------------------------
 # 7. Meta Developer Tools & Open Source Ecosystem (React / PyTorch / Docusaurus 等开源框架)
@@ -113,6 +111,10 @@ DOMAIN-SUFFIX,buck2.build
 DOMAIN-SUFFIX,folly.dev
 DOMAIN-SUFFIX,hhvm.com
 DOMAIN-SUFFIX,hacklang.org
+DOMAIN-SUFFIX,flow.org
+DOMAIN-SUFFIX,graphql.org
+DOMAIN-SUFFIX,pyre-check.org
+DOMAIN-SUFFIX,velox-lib.io
 
 # ------------------------------------------------------------------------------
 # 8. Meta Subsidiary Services & Acquisitions (Giphy 历史关联接口 / Mapillary / CrowdTangle 等)
@@ -126,15 +128,14 @@ DOMAIN-SUFFIX,liverail.com
 DOMAIN-SUFFIX,atdmt.com
 
 # ------------------------------------------------------------------------------
-
-# ------------------------------------------------------------------------------
-# X. Muse Ecosystem & Related Services (Muse 相关的视频、画布、硬件与 AI 规则)
+# 8b. Custom Retained: Muse Ecosystem (用户保留规则：Muse 视频/画布/脑电硬件，非 Meta 旗下)
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,museapp.com
 DOMAIN-SUFFIX,choosemuse.com
 DOMAIN-SUFFIX,interaxon.ca
 
+# ------------------------------------------------------------------------------
 # 9. Process & Client User-Agent Rules (iOS / macOS / 桌面客户端进程与 UA 识别)
 # ------------------------------------------------------------------------------
 USER-AGENT,Facebook*
@@ -177,20 +178,3 @@ IP-CIDR6,2620:0:1c00::/40,no-resolve
 IP-ASN,32934,no-resolve
 IP-ASN,54115,no-resolve
 IP-ASN,63293,no-resolve
-
-# ------------------------------------------------------------------------------
-# 11. Supplemented Meta Core, AI, Messaging & Open Source (补充核心与开源域名)
-# ------------------------------------------------------------------------------
-DOMAIN-SUFFIX,meta.org
-DOMAIN-SUFFIX,facebookmail.com
-DOMAIN-SUFFIX,fb.audio
-DOMAIN-SUFFIX,messenger.net
-DOMAIN-SUFFIX,workplace.com
-DOMAIN-SUFFIX,instagram.net
-DOMAIN-SUFFIX,ig.com
-DOMAIN-SUFFIX,metaquest.com
-DOMAIN-SUFFIX,oculusforbusiness.com
-DOMAIN-SUFFIX,flow.org
-DOMAIN-SUFFIX,graphql.org
-DOMAIN-SUFFIX,pyre-check.org
-DOMAIN-SUFFIX,velox-lib.io

@@ -2,7 +2,7 @@
 # NAME: Discord Complete Ecosystem Rule-Set (Discord.list)
 # DESCRIPTION: Covers Discord Core, Voice/Media RTC Servers, CDN & Attachments,
 #              Game SDKs, Bot Webhooks, Telemetry/Analytics & Official ASNs.
-# UPDATED: 2026-12
+# UPDATED: 2026-12-11
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/Discord.list,"🎮 Discord",extended-matching
 # ==============================================================================

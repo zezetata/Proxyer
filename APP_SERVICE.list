@@ -6,7 +6,7 @@
 #              dedicated CDNs, static assets, APIs, auth & media streaming domains.
 #              Strictly excludes US services (in USA_SERVICE.list), China domestic
 #              services (in China.list), AI services (in AGI.list) & brand lists.
-# UPDATED: 2026-12
+# UPDATED: 2026-12-11
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/APP_SERVICE.list,"🌀 Automatic",extended-matching
 # ==============================================================================
@@ -34,7 +34,6 @@ DOMAIN-SUFFIX,ftchinese.com
 DOMAIN-SUFFIX,ftstrategies.com
 DOMAIN-SUFFIX,ftimg.net
 DOMAIN-SUFFIX,ft-static.com
-DOMAIN-SUFFIX,on.ft.com
 
 # > Thomson Reuters (汤森路透：主站、视频流、金融终端与媒体分发 - UK / Canada)
 DOMAIN-SUFFIX,reuters.com
@@ -81,6 +80,8 @@ DOMAIN-SUFFIX,elpais.com
 DOMAIN-SUFFIX,corriere.it
 DOMAIN-SUFFIX,aljazeera.com
 DOMAIN-SUFFIX,aljazeera.net
+DOMAIN-SUFFIX,heise.de
+DOMAIN-SUFFIX,tagesschau.de
 
 # ------------------------------------------------------------------------------
 # 2. Asia-Pacific, HK, Taiwan, Japan & Korea Media (亚太、港澳台与日韩主流新闻传媒)
@@ -144,6 +145,10 @@ DOMAIN-SUFFIX,donga.com
 DOMAIN-SUFFIX,hani.co.kr
 DOMAIN-SUFFIX,koreaherald.com
 DOMAIN-SUFFIX,koreatimes.co.kr
+DOMAIN-SUFFIX,abc.net.au
+DOMAIN-SUFFIX,cbc.ca
+DOMAIN-SUFFIX,globalnews.ca
+DOMAIN-SUFFIX,globeandmail.com
 
 # > Overseas Chinese Portals (加国无忧、留园、文学城等华文资讯)
 DOMAIN-SUFFIX,caus.com
@@ -173,12 +178,14 @@ DOMAIN-SUFFIX,pscdn.co
 DOMAIN-SUFFIX,spoti.fi
 DOMAIN-SUFFIX,byspotify.com
 DOMAIN-SUFFIX,audio-ak-spotify-com.akamaized.net
+DOMAIN,playlist.new
 
 # > SoundCloud & Deezer (德国与法国流媒体音乐平台 - Germany / France)
 DOMAIN-SUFFIX,soundcloud.com
 DOMAIN-SUFFIX,sndcdn.com
 DOMAIN-SUFFIX,deezer.com
 DOMAIN-SUFFIX,dzcdn.net
+DOMAIN-SUFFIX,qobuz.com
 
 # > Pixiv (日本插画与二次元创作生态全栈：主站、原图 CDN、Booth 商城、Fanbox、百科 - Japan)
 DOMAIN-SUFFIX,pixiv.net
@@ -220,6 +227,17 @@ DOMAIN-SUFFIX,dlsite.com
 DOMAIN-SUFFIX,dlsite.jp
 DOMAIN-SUFFIX,ci-en.net
 DOMAIN-SUFFIX,fanza.com
+DOMAIN-SUFFIX,niconico.jp
+DOMAIN-SUFFIX,cmoa.jp
+DOMAIN-SUFFIX,bookwalker.jp
+DOMAIN-SUFFIX,skeb.jp
+DOMAIN-SUFFIX,fantia.jp
+DOMAIN-SUFFIX,myanimelist.net
+DOMAIN-SUFFIX,anilist.co
+DOMAIN-SUFFIX,mangadex.org
+DOMAIN-SUFFIX,tving.com
+DOMAIN-SUFFIX,wavve.com
+DOMAIN-SUFFIX,watcha.com
 
 # > Bahamut, Ani-One, Muse & KKBOX (台湾巴哈姆特动画疯、木棉花、KKBOX 与香港 Viu - TW / HK)
 DOMAIN-SUFFIX,gamer.com.tw
@@ -263,7 +281,6 @@ DOMAIN-SUFFIX,ororo.tv
 # ------------------------------------------------------------------------------
 # > LY Corporation: LINE, Naver & Yahoo Japan (日本/台湾/泰国国民级通讯与韩国搜索巨头全栈)
 DOMAIN-SUFFIX,line.me
-DOMAIN-SUFFIX,line.naver.jp
 DOMAIN-SUFFIX,line-apps.com
 DOMAIN-SUFFIX,line-apps-beta.com
 DOMAIN-SUFFIX,line-cdn.net
@@ -294,6 +311,7 @@ IP-CIDR,119.235.224.0/21,no-resolve
 IP-CIDR,125.209.208.0/20,no-resolve
 IP-CIDR,147.92.128.0/17,no-resolve
 IP-CIDR,203.104.128.0/19,no-resolve
+DOMAIN-SUFFIX,line.biz
 
 # > Kakao Corp (韩国国民生态全栈：KakaoTalk、Daum 门户、Melon 音乐、Piccoma 漫画 - Korea)
 DOMAIN-SUFFIX,kakao.com
@@ -310,6 +328,7 @@ DOMAIN-SUFFIX,tistory.com
 DOMAIN-SUFFIX,melon.com
 DOMAIN-SUFFIX,meloncdn.com
 DOMAIN-SUFFIX,piccoma.com
+DOMAIN-SUFFIX,kakaotalk.com
 
 # > Viber, Wire, Threema, Element/Matrix & Session (欧洲/瑞士/澳洲高安全加密通讯)
 DOMAIN-SUFFIX,viber.com
@@ -374,13 +393,15 @@ DOMAIN-SUFFIX,trellocdn.com
 DOMAIN-SUFFIX,bitbucket.org
 DOMAIN-SUFFIX,bitbucket.io
 DOMAIN-SUFFIX,sourcetreeapp.com
+DOMAIN-SUFFIX,atlassianstatus.com
 
 # > Canva (澳大利亚在线视觉设计平台全栈：主站、静态图床、字体与导出网关 - Australia)
 DOMAIN-SUFFIX,canva.com
-DOMAIN-SUFFIX,canva.cn
 DOMAIN-SUFFIX,canva.dev
 DOMAIN-SUFFIX,canva-apps.com
 DOMAIN-SUFFIX,cbusercontent.com
+DOMAIN,canva.new
+DOMAIN,design.new
 
 # > Setapp, MacPaw, Craft, Bear & Sketch (欧洲独立开发者与 macOS 精品软件生态)
 DOMAIN-SUFFIX,setapp.com
@@ -419,6 +440,10 @@ DOMAIN-SUFFIX,protonstatus.com
 DOMAIN-SUFFIX,simplelogin.io
 DOMAIN-SUFFIX,simplelogin.co
 DOMAIN-SUFFIX,standardnotes.com
+DOMAIN-SUFFIX,proton.ch
+DOMAIN-SUFFIX,protondrive.com
+DOMAIN-SUFFIX,protonpass.com
+DOMAIN-SUFFIX,protonvpn.net
 
 # > Tuta, Mailfence, StartMail & AdGuard (欧洲安全邮箱与隐私拦截服务 - Germany / Cyprus)
 DOMAIN-SUFFIX,tuta.com
@@ -436,6 +461,8 @@ DOMAIN-SUFFIX,nordaccount.com
 DOMAIN-SUFFIX,nordcdn.com
 DOMAIN-SUFFIX,surfshark.com
 DOMAIN-SUFFIX,expressvpn.com
+DOMAIN-SUFFIX,mullvad.com
+DOMAIN-SUFFIX,standardnotes.org
 
 # > MEGA, pCloud, WeTransfer, Infomaniak & TeraBox (新西兰/瑞士/荷兰/日本云存储网盘)
 DOMAIN-SUFFIX,mega.nz
@@ -482,6 +509,7 @@ DOMAIN-SUFFIX,scaleway.com
 DOMAIN-SUFFIX,scw.cloud
 DOMAIN-SUFFIX,upcloud.com
 DOMAIN-SUFFIX,contabo.com
+DOMAIN-SUFFIX,gandi.net
 
 # > Feeder, Inoreader, FreshRSS & Opera/Vivaldi (欧洲 RSS 阅读器与独立浏览器 - SE / BG / NO)
 DOMAIN-SUFFIX,feeder.co
@@ -622,6 +650,10 @@ DOMAIN-SUFFIX,fiverrcdn.com
 DOMAIN-SUFFIX,wise.com
 DOMAIN-SUFFIX,transferwise.com
 DOMAIN-SUFFIX,revolut.com
+DOMAIN-SUFFIX,n26.com
+DOMAIN-SUFFIX,monzo.com
+DOMAIN-SUFFIX,klarna.com
+DOMAIN-SUFFIX,adyen.com
 
 # ------------------------------------------------------------------------------
 # 7. Education, Academic Publishers & Digital Libraries (国际学术出版、词典与影子图书馆)
@@ -685,6 +717,10 @@ DOMAIN-SUFFIX,libgen.li
 DOMAIN-SUFFIX,sci-hub.se
 DOMAIN-SUFFIX,sci-hub.st
 DOMAIN-SUFFIX,sci-hub.ru
+DOMAIN-SUFFIX,annas-archive.gs
+DOMAIN-SUFFIX,annas-archive.pm
+DOMAIN-SUFFIX,z-lib.gd
+DOMAIN-SUFFIX,singlelogin.cc
 
 # ------------------------------------------------------------------------------
 # 8. Tech Communities, Open Source Distros & Resource Forums (海外技术论坛与 Linux 发行版)
@@ -742,6 +778,7 @@ DOMAIN-SUFFIX,okx.com
 DOMAIN-SUFFIX,okex.com
 DOMAIN-SUFFIX,oklink.com
 DOMAIN-SUFFIX,okcoin.com
+DOMAIN-SUFFIX,okx.cab
 
 # > Bybit, Bitget, Gate.io, HTX (Huobi), KuCoin & MEXC (主流离岸交易所)
 DOMAIN-SUFFIX,bybit.com
@@ -777,6 +814,10 @@ DOMAIN-SUFFIX,bitmex.com
 DOMAIN-SUFFIX,bitstamp.net
 DOMAIN-SUFFIX,bittrex.com
 DOMAIN-SUFFIX,poloniex.com
+DOMAIN-SUFFIX,bitget.site
+DOMAIN-SUFFIX,bybitglobal.com
+DOMAIN-SUFFIX,hyperliquid.xyz
+DOMAIN-SUFFIX,backpack.exchange
 
 # > Korean, Japanese & APAC Exchanges + Market Data (日韩合规所与全球行情工具)
 DOMAIN-SUFFIX,upbit.com
@@ -809,37 +850,3 @@ DOMAIN-SUFFIX,aex.com
 DOMAIN-SUFFIX,bibox.com
 DOMAIN-SUFFIX,ftx.com
 DOMAIN-SUFFIX,zb.com
-
-# ------------------------------------------------------------------------------
-# 10. Supplemented Non-US Services, Media, Anime & Web3 (补充非美主流服务与镜像)
-# ------------------------------------------------------------------------------
-DOMAIN-SUFFIX,proton.ch
-DOMAIN-SUFFIX,protondrive.com
-DOMAIN-SUFFIX,protonpass.com
-DOMAIN-SUFFIX,mullvad.com
-DOMAIN-SUFFIX,annas-archive.gs
-DOMAIN-SUFFIX,annas-archive.pm
-DOMAIN-SUFFIX,z-lib.gd
-DOMAIN-SUFFIX,singlelogin.cc
-DOMAIN-SUFFIX,heise.de
-DOMAIN-SUFFIX,tagesschau.de
-DOMAIN-SUFFIX,abc.net.au
-DOMAIN-SUFFIX,cbc.ca
-DOMAIN-SUFFIX,globalnews.ca
-DOMAIN-SUFFIX,globeandmail.com
-DOMAIN-SUFFIX,qobuz.com
-DOMAIN-SUFFIX,niconico.jp
-DOMAIN-SUFFIX,cmoa.jp
-DOMAIN-SUFFIX,bookwalker.jp
-DOMAIN-SUFFIX,skeb.jp
-DOMAIN-SUFFIX,fantia.jp
-DOMAIN-SUFFIX,line.biz
-DOMAIN-SUFFIX,kakaotalk.com
-DOMAIN-SUFFIX,tving.com
-DOMAIN-SUFFIX,wavve.com
-DOMAIN-SUFFIX,watcha.com
-DOMAIN-SUFFIX,bitget.site
-DOMAIN-SUFFIX,okx.cab
-DOMAIN-SUFFIX,bybitglobal.com
-DOMAIN-SUFFIX,hyperliquid.xyz
-DOMAIN-SUFFIX,backpack.exchange

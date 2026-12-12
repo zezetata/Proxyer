@@ -3,7 +3,7 @@
 # DESCRIPTION: Covers TikTok Web/App, USDS/Oracle Enclave, Video/Live CDNs,
 #              CapCut, Lemon8, TikTok Shop/Ads, Coze/Trae Overseas & ASNs.
 #              Strictly excludes domestic Douyin (.cn / amemv.com / snssdk.com).
-# UPDATED: 2026-12
+# UPDATED: 2026-12-11
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,TikTok.list,TikTok,extended-matching
 # ==============================================================================
@@ -19,6 +19,10 @@ DOMAIN-SUFFIX,tiktokv.eu
 DOMAIN-SUFFIX,tiktokw.us
 DOMAIN-SUFFIX,tiktokw.eu
 DOMAIN-SUFFIX,tiktokus.info
+DOMAIN-SUFFIX,tiktokusds.com
+DOMAIN-SUFFIX,tiktok.app
+DOMAIN-SUFFIX,tiktokapi.com
+DOMAIN-SUFFIX,tiktokw.com
 
 # ------------------------------------------------------------------------------
 # 2. TikTok Video, Audio, Live Streaming & Static CDNs (音视频流、直播流与静态边缘节点)
@@ -93,6 +97,13 @@ DOMAIN-SUFFIX,gauthmath.com
 DOMAIN-SUFFIX,larksuite.com
 DOMAIN-SUFFIX,trae.ai
 DOMAIN-SUFFIX,marscode.com
+DOMAIN-SUFFIX,capcut.ai
+DOMAIN-SUFFIX,trae.com
+DOMAIN-SUFFIX,ciciai.com
+DOMAIN-SUFFIX,cici.com
+DOMAIN-SUFFIX,dola.com
+DOMAIN-SUFFIX,gauth.com
+DOMAIN-SUFFIX,larkoffice.com
 
 # ------------------------------------------------------------------------------
 # 7. Process & Client User-Agent Rules (iOS / macOS / 客户端进程与 UA 精确识别)
@@ -110,7 +121,7 @@ PROCESS-NAME,Lark Helper
 
 # ------------------------------------------------------------------------------
 # 8. ByteDance Overseas Official ASNs & Core IP Blocks (海外专用自治系统号与核心 IP 段)
-# 注：仅包含字节跳动在新加坡、美欧注册的海外 ASN (AS138699 / AS396986)，不含国内 ASN
+# 注：仅包含字节跳动海外及美国 USDS 合规实体 ASN (AS138699 / AS396986 / AS11983)，不含国内 ASN
 # ------------------------------------------------------------------------------
 IP-CIDR,45.114.80.0/22,no-resolve
 IP-CIDR,103.136.220.0/22,no-resolve
@@ -122,17 +133,4 @@ IP-CIDR6,2404:3080::/32,no-resolve
 IP-CIDR6,2605:3b80::/32,no-resolve
 IP-ASN,138699,no-resolve
 IP-ASN,396986,no-resolve
-
-# ------------------------------------------------------------------------------
-# 9. Supplemented TikTok & ByteDance Overseas Apps (补充海外应用与新域)
-# ------------------------------------------------------------------------------
-DOMAIN-SUFFIX,tiktok.app
-DOMAIN-SUFFIX,tiktokapi.com
-DOMAIN-SUFFIX,tiktokw.com
-DOMAIN-SUFFIX,capcut.ai
-DOMAIN-SUFFIX,trae.com
-DOMAIN-SUFFIX,ciciai.com
-DOMAIN-SUFFIX,cici.com
-DOMAIN-SUFFIX,dola.com
-DOMAIN-SUFFIX,gauth.com
-DOMAIN-SUFFIX,larkoffice.com
+IP-ASN,11983,no-resolve

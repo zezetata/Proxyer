@@ -4,7 +4,7 @@
 #              Streaming, Social, Cloud/SaaS, DevOps, Package Registries,
 #              Design, Productivity & Fintech) not in dedicated brand rule-sets.
 #              Each company includes main domains, shorteners, CDNs, APIs & auth.
-# UPDATED: 2026-12
+# UPDATED: 2026-12-11
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/USA_SERVICE.list,"🇺🇸 USA Service",extended-matching
 # ==============================================================================
@@ -318,6 +318,10 @@ DOMAIN-SUFFIX,patreonusercontent.com
 DOMAIN-SUFFIX,buymeacoffee.com
 DOMAIN-SUFFIX,ko-fi.com
 DOMAIN-SUFFIX,gumroad.com
+DOMAIN,story.new
+DOMAIN-SUFFIX,beehiiv.com
+DOMAIN-SUFFIX,kit.com
+DOMAIN-SUFFIX,convertkit.com
 
 # > Pinterest, Imgur, Giphy, Flickr, Unsplash, 500px & DeviantArt (图片、GIF 与视觉社区)
 DOMAIN-SUFFIX,pinterest.com
@@ -531,6 +535,10 @@ DOMAIN-SUFFIX,castro.fm
 # > Figma (在线 UI 设计标杆全栈：主站、静态资源与协作网关)
 DOMAIN-SUFFIX,figma.com
 DOMAIN-SUFFIX,figmacdn.com
+DOMAIN-SUFFIX,figma.site
+DOMAIN-SUFFIX,framer.ai
+DOMAIN-SUFFIX,rive.app
+DOMAIN-SUFFIX,lottiefiles.com
 
 # > Adobe (创意云全栈：主站、Creative Cloud、字体 Typekit、Behance、Stock 与鉴权)
 DOMAIN-SUFFIX,adobe.com
@@ -670,6 +678,7 @@ DOMAIN-SUFFIX,do.co
 DOMAIN-SUFFIX,linode.com
 DOMAIN-SUFFIX,vultr.com
 DOMAIN-SUFFIX,choopa.com
+DOMAIN-SUFFIX,vercel.live
 
 # > Supabase, PlanetScale, Neon, MongoDB, Upstash & Convex (现代 Serverless 数据库与 BaaS)
 DOMAIN-SUFFIX,supabase.com
@@ -695,6 +704,8 @@ DOMAIN-SUFFIX,nhost.io
 DOMAIN-SUFFIX,pocketbase.io
 DOMAIN-SUFFIX,prisma.io
 DOMAIN-SUFFIX,drizzle.team
+DOMAIN-SUFFIX,neon.com
+DOMAIN-SUFFIX,turso.io
 
 # > GitLab, Docker, HashiCorp, Kubernetes & Linux Foundation (DevOps 与容器基础设施全栈)
 DOMAIN-SUFFIX,gitlab.com
@@ -736,6 +747,13 @@ DOMAIN-SUFFIX,tailscale.io
 DOMAIN-SUFFIX,ts.net
 DOMAIN-SUFFIX,zerotier.com
 DOMAIN-SUFFIX,wireguard.com
+DOMAIN-SUFFIX,quay.io
+DOMAIN-SUFFIX,temporal.io
+DOMAIN-SUFFIX,inngest.com
+DOMAIN-SUFFIX,trigger.dev
+DOMAIN-SUFFIX,resend.com
+DOMAIN-SUFFIX,loops.so
+DOMAIN-SUFFIX,postmarkapp.com
 
 # > Programming Languages, Package Registries & StackOverflow (各大语言包管理器与技术问答)
 # 注：npmjs / nuget 已在 Microsoft.list，pub.dev / go.dev 已在 Google.list
@@ -822,6 +840,14 @@ DOMAIN-SUFFIX,tauri.app
 DOMAIN-SUFFIX,expo.dev
 DOMAIN-SUFFIX,expo.io
 DOMAIN-SUFFIX,ionicframework.com
+DOMAIN-SUFFIX,astral.sh
+DOMAIN-SUFFIX,ruff.rs
+DOMAIN-SUFFIX,biomejs.dev
+DOMAIN-SUFFIX,oxc.rs
+DOMAIN-SUFFIX,tanstack.com
+DOMAIN-SUFFIX,trpc.io
+DOMAIN-SUFFIX,hono.dev
+DOMAIN-SUFFIX,zod.dev
 
 # > macOS Productivity & Developer Utilities (Raycast / Proxifier / iTerm2 / Homebrew 等)
 DOMAIN-SUFFIX,alfredapp.com
@@ -850,11 +876,12 @@ DOMAIN-SUFFIX,bjango.com
 DOMAIN-SUFFIX,folivora.ai
 DOMAIN-SUFFIX,contexts.co
 DOMAIN-SUFFIX,rectangleapp.com
-DOMAIN-SUFFIX,alt-tab-macos.netlify.app
 DOMAIN-SUFFIX,keka.io
 DOMAIN-SUFFIX,iina.io
 DOMAIN-SUFFIX,handbrake.fr
 DOMAIN-SUFFIX,obsproject.com
+DOMAIN-SUFFIX,ghostty.org
+DOMAIN-SUFFIX,orbstack.dev
 
 # > Fastly, Akamai, JSDelivr, Unpkg,CDNJS & Let's Encrypt (全球核心 CDN、开源静态源与 SSL 证书)
 DOMAIN-SUFFIX,fastly.com
@@ -920,12 +947,12 @@ DOMAIN-SUFFIX,splunk.com
 DOMAIN-SUFFIX,elastic.co
 DOMAIN-SUFFIX,datadoghq.com
 DOMAIN-SUFFIX,datadoghq.eu
+DOMAIN-SUFFIX,datadog.com
 DOMAIN-SUFFIX,dd-data.com
 DOMAIN-SUFFIX,newrelic.com
 DOMAIN-SUFFIX,nr-data.net
 DOMAIN-SUFFIX,dynatrace.com
 DOMAIN-SUFFIX,pagerduty.com
-DOMAIN-SUFFIX,atlassianstatus.com
 DOMAIN-SUFFIX,okta.com
 DOMAIN-SUFFIX,oktacdn.com
 DOMAIN-SUFFIX,oktapreview.com
@@ -1129,6 +1156,8 @@ DOMAIN-SUFFIX,barchart.com
 DOMAIN-SUFFIX,investing.com
 DOMAIN-SUFFIX,tradingview.com
 DOMAIN-SUFFIX,fred.stlouisfed.org
+DOMAIN-SUFFIX,stripe.dev
+DOMAIN,invoice.new
 
 # > US Regulated Crypto, Web3 Infra, RPC Nodes & Wallets (美国本土合规加密所、公链 RPC 与钱包)
 DOMAIN-SUFFIX,coinbase.com
@@ -1196,6 +1225,9 @@ DOMAIN-SUFFIX,cointelegraph.com
 DOMAIN-SUFFIX,decrypt.co
 DOMAIN-SUFFIX,blockworks.co
 DOMAIN-SUFFIX,bitcointalk.org
+DOMAIN-SUFFIX,base.dev
+DOMAIN-SUFFIX,privy.io
+DOMAIN-SUFFIX,turnkey.com
 
 # > Y Combinator, VC & US Remote Job Boards (硅谷创投、Hacker News 与美国远程招聘平台)
 DOMAIN-SUFFIX,ycombinator.com
@@ -1241,7 +1273,6 @@ DOMAIN-SUFFIX,amd.com
 DOMAIN-SUFFIX,radeon.com
 DOMAIN-SUFFIX,xilinx.com
 DOMAIN-SUFFIX,intel.com
-DOMAIN-SUFFIX,intel.cn
 DOMAIN-SUFFIX,altera.com
 DOMAIN-SUFFIX,qualcomm.com
 DOMAIN-SUFFIX,snapdragon.com
@@ -1273,36 +1304,3 @@ DOMAIN-SUFFIX,boringcompany.com
 # Infini.money Ruleset
 DOMAIN-SUFFIX,infini.money
 USER-AGENT,Infini*
-
-# ------------------------------------------------------------------------------
-# 10. Supplemented US DevTools, SaaS, Infra & Fintech (补充美国开发与基础设施新域)
-# ------------------------------------------------------------------------------
-DOMAIN-SUFFIX,beehiiv.com
-DOMAIN-SUFFIX,kit.com
-DOMAIN-SUFFIX,convertkit.com
-DOMAIN-SUFFIX,vercel.live
-DOMAIN-SUFFIX,resend.com
-DOMAIN-SUFFIX,loops.so
-DOMAIN-SUFFIX,postmarkapp.com
-DOMAIN-SUFFIX,turso.io
-DOMAIN-SUFFIX,temporal.io
-DOMAIN-SUFFIX,inngest.com
-DOMAIN-SUFFIX,trigger.dev
-DOMAIN-SUFFIX,ghostty.org
-DOMAIN-SUFFIX,orbstack.dev
-DOMAIN-SUFFIX,astral.sh
-DOMAIN-SUFFIX,ruff.rs
-DOMAIN-SUFFIX,biomejs.dev
-DOMAIN-SUFFIX,oxc.rs
-DOMAIN-SUFFIX,tanstack.com
-DOMAIN-SUFFIX,trpc.io
-DOMAIN-SUFFIX,hono.dev
-DOMAIN-SUFFIX,zod.dev
-DOMAIN-SUFFIX,figma.site
-DOMAIN-SUFFIX,framer.ai
-DOMAIN-SUFFIX,rive.app
-DOMAIN-SUFFIX,lottiefiles.com
-DOMAIN-SUFFIX,stripe.dev
-DOMAIN-SUFFIX,base.dev
-DOMAIN-SUFFIX,privy.io
-DOMAIN-SUFFIX,turnkey.com

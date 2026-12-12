@@ -1,0 +1,111 @@
+name: Surge Rule-Set Maintenance
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - '*.list'
+      - 'scripts/**'
+  pull_request:
+    branches: [master]
+    paths:
+      - '*.list'
+      - 'scripts/**'
+  schedule:
+    # Weekly Monday 02:00 UTC (10:00 CST): sync official Cloudflare & Telegram IP blocks + validate
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Execution mode'
+        required: true
+        default: 'validate'
+        type: choice
+        options:
+          - validate
+          - sync-ips
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  validate:
+    name: Validate All Rule-Sets
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run rule validator
+        run: python3 scripts/validate_rules.py
+
+  sync-official-ips:
+    name: Sync Official Vendor IP Ranges
+    if: >-
+      (github.event_name == 'schedule' && github.event.schedule == '0 2 * * 1') ||
+      (github.event_name == 'workflow_dispatch' && inputs.mode == 'sync-ips')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch official Cloudflare & Telegram IP feeds
+        run: |
+          mkdir -p /tmp/feeds
+          curl -fsSL https://www.cloudflare.com/ips-v4 -o /tmp/feeds/cf_v4.txt
+          curl -fsSL https://www.cloudflare.com/ips-v6 -o /tmp/feeds/cf_v6.txt
+          curl -fsSL https://core.telegram.org/resources/cidr.txt -o /tmp/feeds/tg_cidr.txt
+      - name: Update managed IP blocks
+        run: |
+          python3 - <<'PY'
+          import datetime, ipaddress, re
+
+          today = datetime.date.today().isoformat()
+
+          def build_rules(paths, extras=()):
+              v4, v6 = [], []
+              for ex in extras:
+                  t, v = [p.strip() for p in ex.split(",")[:2]]
+                  (v4 if t == "IP-CIDR" else v6).append(ipaddress.ip_network(v, strict=False))
+              for p in paths:
+                  for tok in re.split(r"\s+", open(p, encoding="utf-8").read().strip()):
+                      if not tok or tok.startswith("#"):
+                          continue
+                      net = ipaddress.ip_network(tok, strict=False)
+                      (v4 if net.version == 4 else v6).append(net)
+              return [f"IP-CIDR,{n},no-resolve" for n in ipaddress.collapse_addresses(v4)] + [
+                  f"IP-CIDR6,{n},no-resolve" for n in ipaddress.collapse_addresses(v6)
+              ]
+
+          def patch(fname, marker, rules):
+              text = open(fname, encoding="utf-8").read()
+              b, e = f"# BEGIN AUTO-SYNC:{marker}", f"# END AUTO-SYNC:{marker}"
+              pat = re.compile(rf"({re.escape(b)}\n)(.*?)(\n{re.escape(e)})", re.DOTALL)
+              m = pat.search(text)
+              body = "\n".join(rules)
+              if m and m.group(2).strip() != body:
+                  text = pat.sub(rf"\g<1>{body}\g<3>", text, count=1)
+                  text = re.sub(r"^# UPDATED:.*$", f"# UPDATED: {today}", text, count=1, flags=re.MULTILINE)
+                  open(fname, "w", encoding="utf-8").write(text)
+
+          patch("Cloudflare.list", "CLOUDFLARE_IPS", build_rules(
+              ["/tmp/feeds/cf_v4.txt", "/tmp/feeds/cf_v6.txt"],
+              ["IP-CIDR,1.1.1.1/32,no-resolve", "IP-CIDR,1.0.0.1/32,no-resolve"],
+          ))
+          patch("Telegram.list", "TELEGRAM_OFFICIAL_CIDRS", build_rules(["/tmp/feeds/tg_cidr.txt"]))
+          PY
+      - name: Validate updated rule-sets
+        run: python3 scripts/validate_rules.py
+      - name: Open Pull Request if changed
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: 'chore(rules): auto-sync official vendor IP ranges'
+          branch: 'auto/sync-official-ips'
+          delete-branch: true
+          title: 'chore(rules): Auto-sync official Cloudflare & Telegram IP ranges'
+          body: |
+            Automated weekly sync against official vendor IP feeds (`cloudflare.com/ips-*` and `core.telegram.org/resources/cidr.txt`).
+            Passed `scripts/validate_rules.py` with zero errors.

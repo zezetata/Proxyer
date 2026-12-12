@@ -1,30 +1,35 @@
 # ==============================================================================
 # NAME: X, xAI (Grok), Cursor & SpaceX Complete Rule-Set (X.list)
-# DESCRIPTION: Covers X (Twitter), xAI & Grok / Grok Build, Cursor AI IDE,
-#              SpaceX & Starlink, Media CDNs, Client Processes & Official ASNs.
-# UPDATED: 2026-12
+# DESCRIPTION: Covers X (Twitter), xAI & Grok / Grok Build (SpaceXSI Auth &
+#              Grokipedia), Cursor AI IDE & Cloud VMs, SpaceX & Starlink,
+#              Media CDNs, Client Processes & Official ASNs.
+# UPDATED: 2026-12-11
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/X.list,"✖️ X",extended-matching
 # ==============================================================================
 
 # ------------------------------------------------------------------------------
-# 1. xAI & Grok Ecosystem (xAI 官方平台、Grok 网页/客户端、资源站与 API 接口)
-# 注：Grok 独立站与 API 对部分地区有严格校验，建议指向美国固定节点
+# 1. xAI, Grok & SpaceXSI Auth Ecosystem (xAI 官方平台、Grok、Grokipedia 与统一登录)
+# 注：Grok Build 登录已于 2026-11-30 迁移至 accounts.spacexsi.com，
+#     且 Grokipedia 共享 Grok 账号体系，建议指向美国固定节点。
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,xai.com
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,spacexsi.com
 
 # ------------------------------------------------------------------------------
-# 2. Cursor AI IDE & Anysphere Ecosystem (Cursor 编辑器、Tab 补全、Agent 与插件市场)
+# 2. Cursor AI IDE & Anysphere Ecosystem (Cursor 编辑器、云沙盒、Tab 补全与插件市场)
 # 注：Cursor 的 AI 对话与 Tab 实时补全走 api2/api3/repo42 等高并发 HTTP/2 流，
-#     且其内置插件市场依赖 open-vsx.org，统一纳入可彻底解决补全断流与插件下载超时。
+#     云端后台 Agent 沙盒使用 *.cursorvm.com，内置插件市场依赖 open-vsx.org。
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,cursor.com
 DOMAIN-SUFFIX,cursor.sh
 DOMAIN-SUFFIX,cursorapi.com
 DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursorvm.com
 DOMAIN-SUFFIX,cursor.directory
 DOMAIN-SUFFIX,anysphere.inc
 DOMAIN-SUFFIX,anysphere.co

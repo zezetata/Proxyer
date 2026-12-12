@@ -1,15 +1,19 @@
 # ==============================================================================
 # NAME: Hugging Face Complete Ecosystem Rule-Set (HuggingFace.list)
-# DESCRIPTION: Covers Hugging Face Hub, Git LFS & Xet Storage CDNs (cas-bridge),
-#              Spaces (*.hf.space), Inference Endpoints, Gradio, Argilla & CLI.
-#              Strictly excludes domestic mirrors (e.g., hf-mirror.com).
-# UPDATED: 2026-12
+# DESCRIPTION: Covers Hugging Face Hub, Git LFS & Xet Storage CDNs (cas-bridge /
+#              cas-server / transfer / us-eu CDN under *.hf.co), Spaces
+#              (*.hf.space), Inference Endpoints, Gradio, Argilla & CLI.
+#              Strictly excludes domestic mirrors (e.g., hf-mirror.com in China.list).
+# UPDATED: 2026-12-11
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/HuggingFace.list,"🤗 HuggingFace",extended-matching
 # ==============================================================================
 
 # ------------------------------------------------------------------------------
 # 1. Hugging Face Core & Shortener Domains (核心主站、短链与品牌域)
+# 注：hf.co 已完整覆盖 2026 官方 Xet / LFS 节点：
+#     cas-bridge.xethub.hf.co / cas-server.xethub[-eu].hf.co /
+#     transfer.xethub[-eu].hf.co / us.{aws,gcp}.cdn.hf.co / cdn-lfs-{us,eu}-1.hf.co
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,huggingface.com
@@ -18,9 +22,7 @@ DOMAIN-SUFFIX,huggingface.org
 DOMAIN-SUFFIX,hf.co
 
 # ------------------------------------------------------------------------------
-# 2. Model Weights, Datasets, Git LFS & Xet Storage CDNs (大模型权重与数据集高速下载网关)
-# 极其重要：通过 git-lfs / huggingface-cli / hf_transfer 拉取数十 GB 的 safetensors/gguf 模型时，
-#           302 重定向后的真实大文件流量走的是 Xet (xethub / cas-bridge) 与 LFS CDN 边缘域名。
+# 2. Model Weights, Datasets & Xet Storage Legacy/Standalone CDNs (Xet 独立域)
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,xethub.com
 DOMAIN-SUFFIX,xetdata.com

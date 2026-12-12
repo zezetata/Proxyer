@@ -3,7 +3,7 @@
 # DESCRIPTION: Covers Amazon Retail, AWS (Cloud/S3/CloudFront), Amazon AI
 #              (Bedrock/Q/Nova/Kiro), Prime Video, Twitch, Audible/Kindle,
 #              Alexa/Ring, Subsidiaries (IMDb/Goodreads) & Official ASNs.
-# UPDATED: 2026-12
+# UPDATED: 2026-12-11
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,Amazon.list,Amazon,extended-matching
 # ==============================================================================
@@ -22,15 +22,9 @@ DOMAIN-SUFFIX,zappos
 # ------------------------------------------------------------------------------
 # 2. Amazon AI, Bedrock, Amazon Q, Nova & Kiro IDE (大模型、AI 助手与开发工具)
 # ------------------------------------------------------------------------------
-DOMAIN,nova.amazon.com
 DOMAIN-SUFFIX,kiro.dev
-DOMAIN,q.us-east-1.amazonaws.com
-DOMAIN,codewhisperer.us-east-1.amazonaws.com
-DOMAIN,bedrock.us-east-1.amazonaws.com
-DOMAIN,bedrock-runtime.us-east-1.amazonaws.com
-DOMAIN,bedrock-runtime.us-west-2.amazonaws.com
-DOMAIN-SUFFIX,partyrock.aws
-DOMAIN-SUFFIX,sagemaker.aws
+# 注：*.aws 与 *.amazon.com / *.amazonaws.com (Bedrock/Q/Nova/Kiro) 已由对应根后缀覆盖
+DOMAIN-SUFFIX,amazon.ai
 
 # ------------------------------------------------------------------------------
 # 3. Amazon Retail, Shorteners & Global Regional Stores (全球电商主站与短链接)
@@ -74,6 +68,9 @@ DOMAIN-SUFFIX,amazontours.com
 DOMAIN-SUFFIX,amazonuniversity.jobs
 # 收敛匹配全球所有国家/地区二级后缀 (如 amazon.co.*, amazon.com.*)
 DOMAIN-KEYWORD,.amazon.
+DOMAIN-SUFFIX,a2z.com
+DOMAIN-SUFFIX,amazon.co.za
+DOMAIN-SUFFIX,amazon.ie
 
 # ------------------------------------------------------------------------------
 # 4. Amazon Static Media, Images & SSL CDNs (全站商品图床、字体与静态资源)
@@ -81,34 +78,25 @@ DOMAIN-KEYWORD,.amazon.
 DOMAIN-SUFFIX,media-amazon.com
 DOMAIN-SUFFIX,images-amazon.com
 DOMAIN-SUFFIX,ssl-images-amazon.com
-DOMAIN-SUFFIX,ia.media-amazon.com
-DOMAIN-SUFFIX,m.media-amazon.com
 DOMAIN-SUFFIX,amazon-adsystem.com
-DOMAIN-SUFFIX,serving-sys.com
 DOMAIN-SUFFIX,agf-media.com
 
 # ------------------------------------------------------------------------------
 # 5. Amazon Web Services (AWS), S3, CloudFront & Developer Infra (AWS 云服务与 CDN)
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,amazonaws.com
-DOMAIN-SUFFIX,aws.amazon.com
 DOMAIN-SUFFIX,awsstatic.com
 DOMAIN-SUFFIX,awscloud.com
 DOMAIN-SUFFIX,aws.dev
-DOMAIN-SUFFIX,builder.aws
 DOMAIN-SUFFIX,cloudfront.net
 DOMAIN-SUFFIX,elasticbeanstalk.com
-DOMAIN-SUFFIX,elb.amazonaws.com
-DOMAIN-SUFFIX,execute-api.us-east-1.amazonaws.com
-DOMAIN-SUFFIX,execute-api.us-west-2.amazonaws.com
-DOMAIN-SUFFIX,execute-api.ap-northeast-1.amazonaws.com
-DOMAIN-SUFFIX,execute-api.ap-southeast-1.amazonaws.com
 DOMAIN-SUFFIX,amplifyapp.com
 DOMAIN-SUFFIX,awsapps.com
 DOMAIN-SUFFIX,awsdns-cn.net
 DOMAIN-SUFFIX,awsglobalaccelerator.com
-DOMAIN-SUFFIX,chime.aws
 DOMAIN-SUFFIX,wickr.com
+DOMAIN-SUFFIX,amazon.dev
+DOMAIN-SUFFIX,aws.training
 
 # ------------------------------------------------------------------------------
 # 6. Prime Video, Amazon Music & Streaming Media (流媒体视频、音乐与 DRM 分发)
@@ -120,14 +108,7 @@ DOMAIN-SUFFIX,primevideo.tv
 DOMAIN-SUFFIX,aiv-cdn.net
 DOMAIN-SUFFIX,aiv-delivery.net
 DOMAIN-SUFFIX,amazonvideo.com
-DOMAIN-SUFFIX,atv-ps.amazon.com
-DOMAIN-SUFFIX,atv-ext.amazon.com
-DOMAIN-SUFFIX,atv-ext-eu.amazon.com
-DOMAIN-SUFFIX,atv-ext-fe.amazon.com
 DOMAIN-SUFFIX,pv-cdn.net
-DOMAIN-SUFFIX,llnwd.net
-DOMAIN-SUFFIX,music.amazon.com
-DOMAIN-SUFFIX,music.amazon.co.jp
 DOMAIN-SUFFIX,amazonmusic.com
 
 # ------------------------------------------------------------------------------
@@ -139,6 +120,7 @@ DOMAIN-SUFFIX,twitchsvc.net
 DOMAIN-SUFFIX,jtvnw.net
 DOMAIN-SUFFIX,ttvnw.net
 DOMAIN-SUFFIX,ext-twitch.tv
+DOMAIN-SUFFIX,primegaming.com
 
 # ------------------------------------------------------------------------------
 # 8. Kindle, Audible, ComiXology & Digital Publishing (电子书、有声书与漫画同步)
@@ -161,13 +143,13 @@ DOMAIN-SUFFIX,abebooks.com
 DOMAIN-SUFFIX,bookdepository.com
 DOMAIN-SUFFIX,createspace.com
 DOMAIN-SUFFIX,acx.com
+DOMAIN-SUFFIX,audible.co
 
 # ------------------------------------------------------------------------------
 # 9. Alexa, Echo, Ring, Blink, Eero & Smart Home (智能语音、安防摄像头与硬件固件)
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,alexa.com
 DOMAIN-SUFFIX,amazonalexa.com
-DOMAIN-SUFFIX,echo-api.amazon.com
 DOMAIN-SUFFIX,firetvcaptiveportal.com
 DOMAIN-SUFFIX,ring.com
 DOMAIN-SUFFIX,blinkforhome.com
@@ -246,14 +228,3 @@ IP-CIDR,199.9.248.0/21,no-resolve
 IP-ASN,46489,no-resolve
 IP-ASN,16509,no-resolve
 IP-ASN,14618,no-resolve
-
-# ------------------------------------------------------------------------------
-# 13. Supplemented Amazon AI, AWS & Media Endpoints (补充 AI、AWS 与生态域名)
-# ------------------------------------------------------------------------------
-DOMAIN-SUFFIX,amazon.dev
-DOMAIN-SUFFIX,kiro.aws
-DOMAIN-SUFFIX,aws.training
-DOMAIN-SUFFIX,primegaming.com
-DOMAIN-SUFFIX,audible.co
-DOMAIN,bedrock-agent-runtime.us-east-1.amazonaws.com
-DOMAIN,bedrock-agent-runtime.us-west-2.amazonaws.com

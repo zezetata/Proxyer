@@ -1,8 +1,8 @@
 # ==============================================================================
 # NAME: Samsung Complete Ecosystem Rule-Set (Samsung.list)
 # DESCRIPTION: Covers Samsung Core, Account/Cloud, Galaxy Store, OTA/Knox,
-#              Bixby/Galaxy AI, SmartThings IoT, Samsung Pay/Wallet & Official ASNs.
-# UPDATED: 2026-12
+#              Bixby/Galaxy AI, SmartThings IoT, Samsung Pay/Wallet, Harman & ASN.
+# UPDATED: 2026-12-11
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/Samsung.list,"📱 Samsung",extended-matching
 # ==============================================================================
@@ -22,11 +22,13 @@ DOMAIN-SUFFIX,samsungcn.com
 DOMAIN-SUFFIX,samsungusa.com
 DOMAIN-SUFFIX,samsungelectronics.com
 DOMAIN-SUFFIX,samsungmobile.com
+DOMAIN-SUFFIX,samsungmobilepress.com
 
 # ------------------------------------------------------------------------------
 # 2. Account, Cloud, Find & Pass (三星账户、云同步、查找设备与密码管理)
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,samsungcloud.com
+DOMAIN-SUFFIX,samsungcloud.co.kr
 DOMAIN-SUFFIX,samsungcloudcdn.com
 DOMAIN-SUFFIX,samsungcloudplatform.com
 DOMAIN-SUFFIX,samsungcloudsolution.com
@@ -67,7 +69,7 @@ DOMAIN-SUFFIX,samsungdm.com
 DOMAIN-SUFFIX,samsungpush.com
 
 # ------------------------------------------------------------------------------
-# 5. Galaxy AI, Bixby, Health, SmartThings, Wallet & DeX (AI、物联网与支付生态)
+# 5. Galaxy AI, Bixby, Health, SmartThings, Wallet, DeX & Harman (AI、物联网与生态)
 # ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,samsungai.com
 DOMAIN-SUFFIX,bixby.com
@@ -89,6 +91,7 @@ DOMAIN-SUFFIX,samsungsds.com
 DOMAIN-SUFFIX,samsungdisplay.com
 DOMAIN-SUFFIX,samsungsem.com
 DOMAIN-SUFFIX,samsungresearch.com
+DOMAIN-SUFFIX,harman.com
 
 # ------------------------------------------------------------------------------
 # 6. Keyword Fallback & Official ASNs (关键字兜底与三星官方自治系统号)
