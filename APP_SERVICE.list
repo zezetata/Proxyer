@@ -6,7 +6,7 @@
 #              dedicated CDNs, static assets, APIs, auth & media streaming domains.
 #              Strictly excludes US services (in USA_SERVICE.list), China domestic
 #              services (in China.list), AI services (in AGI.list) & brand lists.
-# UPDATED: 2026-12-11
+# UPDATED: 2026-12-12
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/APP_SERVICE.list,"🌀 Automatic",extended-matching
 # ==============================================================================
@@ -82,6 +82,14 @@ DOMAIN-SUFFIX,aljazeera.com
 DOMAIN-SUFFIX,aljazeera.net
 DOMAIN-SUFFIX,heise.de
 DOMAIN-SUFFIX,tagesschau.de
+# 2026 Top 100 Non-US News, Magazines & Broadcasting
+DOMAIN-SUFFIX,ground.news
+DOMAIN-SUFFIX,dailymail.co.uk
+DOMAIN-SUFFIX,pressreader.com
+DOMAIN-SUFFIX,readly.co
+DOMAIN-SUFFIX,itv.com
+DOMAIN-SUFFIX,itvstatic.com
+DOMAIN-SUFFIX,britbox.com
 
 # ------------------------------------------------------------------------------
 # 2. Asia-Pacific, HK, Taiwan, Japan & Korea Media (亚太、港澳台与日韩主流新闻传媒)
@@ -157,6 +165,8 @@ DOMAIN-SUFFIX,6parknews.com
 DOMAIN-SUFFIX,wenxuecity.com
 DOMAIN-SUFFIX,sinovision.net
 DOMAIN-SUFFIX,cnd.org
+# 2026 Top 100 APAC News & Media
+DOMAIN-SUFFIX,smartnews.com
 
 # ------------------------------------------------------------------------------
 # 3. Non-US Audio, Video, Anime & Art Ecosystems (非美流媒体音视频、二次元与动漫平台)
@@ -275,6 +285,53 @@ DOMAIN-SUFFIX,ifsp.tv
 DOMAIN-SUFFIX,olevod.com
 DOMAIN-SUFFIX,nivod.tv
 DOMAIN-SUFFIX,ororo.tv
+# 2026 Top 100 Non-US Streaming, Photo/Video, Comics, Music, Short-Drama & Overseas Media
+DOMAIN-SUFFIX,kick.com
+DOMAIN-SUFFIX,lightricks.com
+DOMAIN-SUFFIX,facetuneapp.com
+DOMAIN-SUFFIX,remini.ai
+DOMAIN-SUFFIX,spliceapp.com
+DOMAIN-SUFFIX,bazaart.com
+DOMAIN-SUFFIX,bazaart.me
+DOMAIN-SUFFIX,blackmagicdesign.com
+DOMAIN-SUFFIX,mubi.com
+DOMAIN-SUFFIX,dazn.com
+DOMAIN-SUFFIX,dazn-api.com
+DOMAIN-SUFFIX,dazndn.com
+DOMAIN-SUFFIX,indazn.com
+DOMAIN-SUFFIX,hotstar.com
+DOMAIN-SUFFIX,dice.fm
+DOMAIN-SUFFIX,shueisha.co.jp
+DOMAIN-SUFFIX,manga-up.com
+DOMAIN-SUFFIX,tapas.io
+DOMAIN-SUFFIX,tappytoon.com
+DOMAIN-SUFFIX,manta.net
+DOMAIN-SUFFIX,lezhin.com
+DOMAIN-SUFFIX,lezhinus.com
+DOMAIN-SUFFIX,bandlab.com
+DOMAIN-SUFFIX,mixcloud.com
+DOMAIN-SUFFIX,musescore.com
+DOMAIN-SUFFIX,musescore.org
+DOMAIN-SUFFIX,yousician.com
+DOMAIN-SUFFIX,pocketfm.com
+DOMAIN-SUFFIX,kukufm.com
+DOMAIN-SUFFIX,jiosaavn.com
+DOMAIN-SUFFIX,anghami.com
+DOMAIN-SUFFIX,dramaboxdb.com
+DOMAIN-SUFFIX,reelshort.com
+DOMAIN-SUFFIX,shorttv.live
+DOMAIN-SUFFIX,goodshort.com
+DOMAIN-SUFFIX,goodreels.com
+DOMAIN-SUFFIX,mydramawave.com
+DOMAIN-SUFFIX,netshort.com
+DOMAIN-SUFFIX,flickreels.net
+DOMAIN-SUFFIX,iq.com
+DOMAIN-SUFFIX,wetv.vip
+DOMAIN-SUFFIX,wetvinfo.com
+DOMAIN-SUFFIX,biliintl.com
+DOMAIN-SUFFIX,bstarstatic.com
+DOMAIN-SUFFIX,joox.com
+DOMAIN-SUFFIX,castbox.fm
 
 # ------------------------------------------------------------------------------
 # 4. Non-US Instant Messaging, VoIP & Social Portals (日韩、欧洲与全球离岸通讯社交)
@@ -366,6 +423,21 @@ DOMAIN-SUFFIX,lihkg.com
 DOMAIN-SUFFIX,discuss.com.hk
 DOMAIN-SUFFIX,uwants.com
 DOMAIN-SUFFIX,badoo.com
+# 2026 Top 100 Non-US Social, VoIP, Dating & Live
+DOMAIN-SUFFIX,textnow.com
+DOMAIN-SUFFIX,badoo.app
+DOMAIN-SUFFIX,badoocdn.com
+DOMAIN-SUFFIX,ltrbxd.com
+DOMAIN-SUFFIX,yubo.live
+DOMAIN-SUFFIX,imo.im
+DOMAIN-SUFFIX,imoim.net
+DOMAIN-SUFFIX,imostatic.com
+DOMAIN-SUFFIX,feeld.co
+DOMAIN-SUFFIX,gowish.com
+DOMAIN-SUFFIX,truecaller.com
+DOMAIN-SUFFIX,bigo.tv
+DOMAIN-SUFFIX,bigo.sg
+DOMAIN-SUFFIX,bigolive.tv
 
 # ------------------------------------------------------------------------------
 # 5. Global Developer Tools, Design, Privacy Mail & Cloud (非美开发、设计、加密邮箱与云盘)
@@ -520,6 +592,41 @@ DOMAIN-SUFFIX,opera.com
 DOMAIN-SUFFIX,operacdn.com
 DOMAIN-SUFFIX,opera-api.com
 DOMAIN,wego.here.com
+# 2026 Top 100 Non-US Productivity, Design, VPN, DNS & Remote Utilities
+DOMAIN-SUFFIX,goodnotescloud.com
+DOMAIN-SUFFIX,goodnotes-devops.com
+DOMAIN-SUFFIX,goodnotes.email
+DOMAIN-SUFFIX,culturedcode.com
+DOMAIN-SUFFIX,things.app
+DOMAIN-SUFFIX,any.do
+DOMAIN-SUFFIX,readdle.com
+DOMAIN-SUFFIX,fastmail.com
+DOMAIN-SUFFIX,thegrizzlylabs.com
+DOMAIN-SUFFIX,smallpdf.com
+DOMAIN-SUFFIX,ilovepdf.com
+DOMAIN-SUFFIX,nordcheckout.com
+DOMAIN-SUFFIX,nord-apps.com
+DOMAIN-SUFFIX,expressvpn.net
+DOMAIN-SUFFIX,anydesk.com
+DOMAIN-SUFFIX,teamviewer.com
+DOMAIN-SUFFIX,happ.su
+DOMAIN-SUFFIX,happ.info
+DOMAIN-SUFFIX,adguard-dns.io
+DOMAIN-SUFFIX,adguardaccount.com
+DOMAIN-SUFFIX,adguard-mail.com
+DOMAIN-SUFFIX,controld.com
+DOMAIN-SUFFIX,shapr3d.com
+DOMAIN-SUFFIX,nomadsculpt.com
+DOMAIN-SUFFIX,ibispaint.com
+DOMAIN-SUFFIX,clipstudio.net
+DOMAIN-SUFFIX,clip-studio.com
+DOMAIN-SUFFIX,celsys.co.jp
+DOMAIN-SUFFIX,inshot.com
+DOMAIN-SUFFIX,inshot.app
+DOMAIN-SUFFIX,camscanner.com
+DOMAIN-SUFFIX,rustdesk.com
+DOMAIN-SUFFIX,stash.ws
+DOMAIN-SUFFIX,stash.wiki
 
 # ------------------------------------------------------------------------------
 # 6. Non-US E-Commerce, Travel, Gaming & Gig Economy (非美跨境电商、日韩大厂游戏与出行)
@@ -654,6 +761,143 @@ DOMAIN-SUFFIX,n26.com
 DOMAIN-SUFFIX,monzo.com
 DOMAIN-SUFFIX,klarna.com
 DOMAIN-SUFFIX,adyen.com
+# 2026 Top 100 Non-US Fintech, Shopping, Food, Travel, Transit & Cross-Border Commerce
+DOMAIN-SUFFIX,afterpay.com
+DOMAIN-SUFFIX,zip.co
+DOMAIN-SUFFIX,sezzle.com
+DOMAIN-SUFFIX,traderepublic.com
+DOMAIN-SUFFIX,trading212.com
+DOMAIN-SUFFIX,phonepe.com
+DOMAIN-SUFFIX,mercadopago.com
+DOMAIN-SUFFIX,nubank.com.br
+DOMAIN-SUFFIX,ikea.com
+DOMAIN-SUFFIX,adidas.com
+DOMAIN-SUFFIX,sephora.com
+DOMAIN-SUFFIX,vinted.com
+DOMAIN-SUFFIX,vinted.net
+DOMAIN-SUFFIX,depop.com
+DOMAIN-SUFFIX,mercadolibre.com
+DOMAIN-SUFFIX,lidl.com
+DOMAIN-SUFFIX,tesco.com
+DOMAIN-SUFFIX,flipkart.com
+DOMAIN-SUFFIX,temu.com
+DOMAIN-SUFFIX,kwcdn.com
+DOMAIN-SUFFIX,shein.com
+DOMAIN-SUFFIX,ltwebstatic.com
+DOMAIN-SUFFIX,aliexpress.com
+DOMAIN-SUFFIX,aliexpress.us
+DOMAIN-SUFFIX,aliexpress-media.com
+DOMAIN-SUFFIX,dhgate.com
+DOMAIN-SUFFIX,recime.app
+DOMAIN-SUFFIX,vivino.com
+DOMAIN-SUFFIX,toogoodtogo.com
+DOMAIN-SUFFIX,wolt.com
+DOMAIN-SUFFIX,deliveroo.co.uk
+DOMAIN-SUFFIX,deliveroo.com
+DOMAIN-SUFFIX,just-eat.co.uk
+DOMAIN-SUFFIX,justeattakeaway.com
+DOMAIN-SUFFIX,timhortons.ca
+DOMAIN-SUFFIX,timhortons.com
+DOMAIN-SUFFIX,ifood.com.br
+DOMAIN-SUFFIX,zomato.com
+DOMAIN-SUFFIX,blinkit.com
+DOMAIN-SUFFIX,swiggy.com
+DOMAIN-SUFFIX,foodpanda.com
+DOMAIN-SUFFIX,ryanair.com
+DOMAIN-SUFFIX,easyjet.com
+DOMAIN-SUFFIX,lufthansa.com
+DOMAIN-SUFFIX,hopper.com
+DOMAIN-SUFFIX,ihg.com
+DOMAIN-SUFFIX,thetrainline.com
+DOMAIN-SUFFIX,bahn.de
+DOMAIN-SUFFIX,flixbus.com
+DOMAIN-SUFFIX,flightradar24.com
+DOMAIN-SUFFIX,airalo.com
+DOMAIN-SUFFIX,holafly.com
+DOMAIN-SUFFIX,rome2rio.com
+DOMAIN-SUFFIX,getyourguide.com
+DOMAIN-SUFFIX,prioritypass.com
+DOMAIN-SUFFIX,bolt.eu
+DOMAIN-SUFFIX,paybyphone.com
+DOMAIN-SUFFIX,easyparkgroup.com
+DOMAIN-SUFFIX,transitapp.com
+DOMAIN-SUFFIX,moovitapp.com
+DOMAIN-SUFFIX,citymapper.com
+# 2026 Top 100 Non-US Global Mobile Games
+DOMAIN-SUFFIX,supercellid.com
+DOMAIN-SUFFIX,supercellgames.com
+DOMAIN-SUFFIX,supercellstore.com
+DOMAIN-SUFFIX,supercellcreators.com
+DOMAIN-SUFFIX,supercell.net
+DOMAIN-SUFFIX,brawlstars.com
+DOMAIN-SUFFIX,clashroyale.com
+DOMAIN-SUFFIX,supr.cl
+DOMAIN-SUFFIX,ninjakiwi.com
+DOMAIN-SUFFIX,nkstatic.com
+DOMAIN-SUFFIX,ndemiccreations.com
+DOMAIN-SUFFIX,garena.sg
+DOMAIN-SUFFIX,warframe.com
+DOMAIN-SUFFIX,digitalextremes.com
+DOMAIN-SUFFIX,shiftup.co.kr
+DOMAIN-SUFFIX,nikke-en.com
+DOMAIN-SUFFIX,nikke-global.com
+DOMAIN-SUFFIX,netmarble.com
+DOMAIN-SUFFIX,bandainamcoent.com
+DOMAIN-SUFFIX,bandainamcoent.eu
+DOMAIN-SUFFIX,square-enix-games.com
+DOMAIN-SUFFIX,playtika.com
+DOMAIN-SUFFIX,sega-account.com
+DOMAIN-SUFFIX,dreamgames.com
+DOMAIN-SUFFIX,playrix.com
+DOMAIN-SUFFIX,konami.com
+DOMAIN-SUFFIX,miniclip.com
+DOMAIN-SUFFIX,moonactive.com
+DOMAIN-SUFFIX,coinmaster.com
+DOMAIN-SUFFIX,coinmastergame.com
+DOMAIN-SUFFIX,pokemontcgpocket.com
+DOMAIN-SUFFIX,pokemon.com
+DOMAIN-SUFFIX,pokemon.co.jp
+DOMAIN-SUFFIX,dena.com
+DOMAIN-SUFFIX,lichess.org
+DOMAIN-SUFFIX,geoguessr.com
+DOMAIN-SUFFIX,sybogames.com
+DOMAIN-SUFFIX,subwaysurfers.com
+DOMAIN-SUFFIX,outfit7.com
+DOMAIN-SUFFIX,rovio.com
+DOMAIN-SUFFIX,voodoo.io
+DOMAIN-SUFFIX,playbalatro.com
+DOMAIN-SUFFIX,playstack.com
+DOMAIN-SUFFIX,robtopgames.com
+# 2026 Top 100 Overseas Global-Server Games (HoYoverse / Gryphline / Kuro / Level Infinite / Century / FirstFun)
+DOMAIN-SUFFIX,lastwar.com
+DOMAIN-SUFFIX,firstfun.com
+DOMAIN-SUFFIX,centurygames.com
+DOMAIN-SUFFIX,levelinfinite.com
+DOMAIN-SUFFIX,honorofkingsworld.com
+DOMAIN-SUFFIX,pubgmobile.com
+DOMAIN-SUFFIX,intlgame.com
+DOMAIN-SUFFIX,playdeltaforce.com
+DOMAIN-SUFFIX,mobilelegends.com
+DOMAIN-SUFFIX,youngjoygame.com
+DOMAIN-SUFFIX,farlightgames.com
+DOMAIN-SUFFIX,lilithcdn.com
+DOMAIN-SUFFIX,neteasegames.com
+DOMAIN-SUFFIX,easebar.com
+DOMAIN-SUFFIX,loadingbay.com
+DOMAIN-SUFFIX,marvelrivals.com
+DOMAIN-SUFFIX,oncehuman.game
+DOMAIN-SUFFIX,hoyoverse.com
+DOMAIN-SUFFIX,hoyolab.com
+DOMAIN-SUFFIX,kurogames.net
+DOMAIN-SUFFIX,kurogame-service.com
+DOMAIN-SUFFIX,aki-game.net
+DOMAIN-SUFFIX,aki-game2.net
+DOMAIN-SUFFIX,gryphline.com
+DOMAIN-SUFFIX,hg-cdn.com
+DOMAIN-SUFFIX,yo-star.com
+DOMAIN-SUFFIX,microfun.com
+DOMAIN-SUFFIX,hungrystudio.com
+DOMAIN-SUFFIX,vitastudio.ai
 
 # ------------------------------------------------------------------------------
 # 7. Education, Academic Publishers & Digital Libraries (国际学术出版、词典与影子图书馆)
@@ -721,6 +965,26 @@ DOMAIN-SUFFIX,annas-archive.gs
 DOMAIN-SUFFIX,annas-archive.pm
 DOMAIN-SUFFIX,z-lib.gd
 DOMAIN-SUFFIX,singlelogin.cc
+# 2026 Top 100 Non-US Books, Reading & Education
+DOMAIN-SUFFIX,thestorygraph.com
+DOMAIN-SUFFIX,wattpad.com
+DOMAIN-SUFFIX,storytel.com
+DOMAIN-SUFFIX,blinkist.com
+DOMAIN-SUFFIX,makeheadway.com
+DOMAIN-SUFFIX,inkitt.com
+DOMAIN-SUFFIX,ankiweb.net
+DOMAIN-SUFFIX,ankiuser.net
+DOMAIN-SUFFIX,kahoot.com
+DOMAIN-SUFFIX,kahoot.it
+DOMAIN-SUFFIX,babbel.com
+DOMAIN-SUFFIX,busuu.com
+DOMAIN-SUFFIX,knowunity.com
+DOMAIN-SUFFIX,lingokids.com
+DOMAIN-SUFFIX,moodle.org
+DOMAIN-SUFFIX,moodle.com
+DOMAIN-SUFFIX,webnovel.com
+DOMAIN-SUFFIX,goodnovel.com
+DOMAIN-SUFFIX,dreame.com
 
 # ------------------------------------------------------------------------------
 # 8. Tech Communities, Open Source Distros & Resource Forums (海外技术论坛与 Linux 发行版)
@@ -850,3 +1114,47 @@ DOMAIN-SUFFIX,aex.com
 DOMAIN-SUFFIX,bibox.com
 DOMAIN-SUFFIX,ftx.com
 DOMAIN-SUFFIX,zb.com
+
+# ------------------------------------------------------------------------------
+# 10. Non-US Health, Weather, Sports & Smart Home (非美健康医疗、气象、体育与智能家居)
+# ------------------------------------------------------------------------------
+# Non-US Health, Fitness & Medical
+DOMAIN-SUFFIX,yazio.com
+DOMAIN-SUFFIX,cronometer.com
+DOMAIN-SUFFIX,komoot.com
+DOMAIN-SUFFIX,ouraring.com
+DOMAIN-SUFFIX,flo.health
+DOMAIN-SUFFIX,helloclue.com
+DOMAIN-SUFFIX,hevyapp.com
+DOMAIN-SUFFIX,hevy.com
+DOMAIN-SUFFIX,tantsissa.com
+DOMAIN-SUFFIX,yuka.io
+DOMAIN-SUFFIX,doctolib.fr
+DOMAIN-SUFFIX,doctolib.de
+# Non-US Weather & Global Radar
+DOMAIN-SUFFIX,windy.com
+DOMAIN-SUFFIX,foreca.com
+DOMAIN-SUFFIX,yr.no
+DOMAIN-SUFFIX,met.no
+DOMAIN-SUFFIX,weatherandradar.com
+DOMAIN-SUFFIX,weatherandradar.co.uk
+DOMAIN-SUFFIX,wetteronline.de
+DOMAIN-SUFFIX,ventusky.com
+DOMAIN-SUFFIX,zoom.earth
+# Non-US Sports, Live Scores & Leagues
+DOMAIN-SUFFIX,thescore.com
+DOMAIN-SUFFIX,sofascore.com
+DOMAIN-SUFFIX,fotmob.com
+DOMAIN-SUFFIX,flashscore.com
+DOMAIN-SUFFIX,formula1.com
+DOMAIN-SUFFIX,onefootball.com
+DOMAIN-SUFFIX,bet365.com
+DOMAIN-SUFFIX,premierleague.com
+DOMAIN-SUFFIX,fifa.com
+# Non-US Smart Home & Lifestyle
+DOMAIN-SUFFIX,philips-hue.com
+DOMAIN-SUFFIX,meethue.com
+DOMAIN-SUFFIX,lg.com
+DOMAIN-SUFFIX,ecobee.com
+DOMAIN-SUFFIX,booksy.com
+DOMAIN-SUFFIX,tuyaeu.com

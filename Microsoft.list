@@ -2,7 +2,7 @@
 # NAME: Microsoft Complete Ecosystem Rule-Set (Microsoft.list)
 # DESCRIPTION: Covers Microsoft Core, Copilot/AI, Microsoft 365 (Office/OneDrive/
 #              Teams/Outlook), Azure, GitHub/VSCode/DevTools, Xbox, LinkedIn & ASN.
-# UPDATED: 2026-12-11
+# UPDATED: 2026-12-12
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,Microsoft.list,Microsoft,extended-matching
 # ==============================================================================
@@ -203,6 +203,9 @@ DOMAIN-SUFFIX,mojang.com
 DOMAIN-SUFFIX,bethesda.net
 DOMAIN-SUFFIX,activisionblizzard.com
 DOMAIN-SUFFIX,callofduty.com
+# King (Candy Crush / Activision Blizzard King)
+DOMAIN-SUFFIX,king.com
+DOMAIN-SUFFIX,midasplayer.net
 
 # ------------------------------------------------------------------------------
 # 11. LinkedIn Ecosystem (领英职场社交与静态资源)

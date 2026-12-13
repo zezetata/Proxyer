@@ -2,7 +2,7 @@
 # NAME: Meta Complete Ecosystem Rule-Set (Meta.list)
 # DESCRIPTION: Covers Meta AI / Llama, Facebook, Instagram, Threads, WhatsApp,
 #              Messenger, Quest/VR (Oculus), Open Source Frameworks & ASN/IPs.
-# UPDATED: 2026-12-11
+# UPDATED: 2026-12-12
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,Meta.list,Meta,extended-matching
 # ==============================================================================
@@ -29,6 +29,9 @@ DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,metademolab.com
 DOMAIN-SUFFIX,wit.ai
+# Muse from Meta & Conductor (2026 Official Agentic Ecosystem)
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,conductor.build
 
 # ------------------------------------------------------------------------------
 # 3. Facebook & Messenger Ecosystem (Facebook 社交主站、短链与 Messenger 通信)
@@ -128,9 +131,8 @@ DOMAIN-SUFFIX,liverail.com
 DOMAIN-SUFFIX,atdmt.com
 
 # ------------------------------------------------------------------------------
-# 8b. Custom Retained: Muse Ecosystem (用户保留规则：Muse 视频/画布/脑电硬件，非 Meta 旗下)
+# 8b. Custom Retained: Non-Meta Muse Tools (用户保留规则：Muse 画布/脑电硬件，非 Meta 旗下)
 # ------------------------------------------------------------------------------
-DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,museapp.com
 DOMAIN-SUFFIX,choosemuse.com
 DOMAIN-SUFFIX,interaxon.ca

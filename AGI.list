@@ -7,7 +7,7 @@
 #              Strictly excludes China Mainland AI (in China.list) and dedicated
 #              brand lists (Google, OpenAI, Anthropic, Meta, Microsoft, Amazon,
 #              X/xAI/Grok/Cursor & HuggingFace).
-# UPDATED: 2026-12-11
+# UPDATED: 2026-12-12
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/AGI.list,"💥 AGI",extended-matching
 # ==============================================================================
@@ -213,6 +213,14 @@ DOMAIN-SUFFIX,induced.ai
 DOMAIN-SUFFIX,anon.com
 DOMAIN-SUFFIX,parallel.ai
 DOMAIN-SUFFIX,linkup.so
+# 2026 Agentic Browsers, Cloud Browsers & Phone-Use Agents
+DOMAIN-SUFFIX,fellou.ai
+DOMAIN-SUFFIX,operaneon.com
+DOMAIN-SUFFIX,droidrun.ai
+DOMAIN-SUFFIX,mobilerun.ai
+DOMAIN-SUFFIX,minitap.ai
+DOMAIN-SUFFIX,anchorbrowser.io
+DOMAIN-SUFFIX,airtop.ai
 
 # ------------------------------------------------------------------------------
 # 4. Multi-Model Chat Hubs, Clients & AI Roleplay (多模型聚合前端、桌面客户端与角色扮演)
@@ -250,10 +258,38 @@ DOMAIN-SUFFIX,crushon.ai
 DOMAIN-SUFFIX,replika.com
 DOMAIN-SUFFIX,replika.ai
 DOMAIN-SUFFIX,talkie-ai.com
+# 2026 Personal Always-On & Multi-Model Agent Apps (Orca AI, OpenClaw, Poke, Simular)
+DOMAIN-SUFFIX,orcabay.ai
+DOMAIN-SUFFIX,openclaw.ai
+DOMAIN-SUFFIX,clawhub.ai
+DOMAIN-SUFFIX,folk.com
+DOMAIN-SUFFIX,poke.com
+DOMAIN-SUFFIX,wajo.ai
+DOMAIN-SUFFIX,simular.ai
 
 # ------------------------------------------------------------------------------
 # 5. AI Coding IDEs, Autonomous Agents & Full-Stack Builders (AI 编程 IDE 与全栈应用生成)
 # 注：Cursor 已归入 X.list，GitHub Copilot 已归入 Microsoft.list，Kiro 已归入 Amazon.list
+# 2026 Parallel ADEs & Coding Agent Control Planes (Orca IDE, Paradev, Emdash, Factory, Roomote)
+DOMAIN-SUFFIX,orca.dev
+DOMAIN-SUFFIX,paradev.com
+DOMAIN-SUFFIX,superset.sh
+DOMAIN-SUFFIX,emdash.com
+DOMAIN-SUFFIX,paseo.sh
+DOMAIN-SUFFIX,t3.codes
+DOMAIN-SUFFIX,agentgrid.sh
+DOMAIN-SUFFIX,appmorphy.com
+DOMAIN-SUFFIX,factory.com
+DOMAIN-SUFFIX,vibekanban.com
+DOMAIN-SUFFIX,traycer.ai
+DOMAIN-SUFFIX,nimbalyst.com
+DOMAIN-SUFFIX,herdr.dev
+DOMAIN-SUFFIX,manaflow.com
+DOMAIN-SUFFIX,super.engineering
+DOMAIN-SUFFIX,cognition.com
+DOMAIN-SUFFIX,roomote.dev
+DOMAIN-SUFFIX,goose-docs.ai
+DOMAIN-SUFFIX,vybe.build
 # ------------------------------------------------------------------------------
 # > Windsurf & Codeium (Exafunction 旗下 Agentic IDE 与代码补全全栈)
 PROCESS-NAME,Windsurf
@@ -425,6 +461,22 @@ DOMAIN-SUFFIX,marqo.ai
 DOMAIN-SUFFIX,turbopuffer.com
 DOMAIN-SUFFIX,neo4j.com
 DOMAIN-SUFFIX,falkordb.com
+# 2026 Agent Workflows, Memory Layer, Enterprise CX Agents & MCP Hubs
+DOMAIN-SUFFIX,agenta.ai
+DOMAIN-SUFFIX,lindy.ai
+DOMAIN-SUFFIX,gumloop.com
+DOMAIN-SUFFIX,relay.app
+DOMAIN-SUFFIX,cognee.ai
+DOMAIN-SUFFIX,supermemory.ai
+DOMAIN-SUFFIX,sierra.ai
+DOMAIN-SUFFIX,decagon.ai
+DOMAIN-SUFFIX,stackai.com
+DOMAIN-SUFFIX,happyrobot.ai
+DOMAIN-SUFFIX,arcade.dev
+DOMAIN-SUFFIX,pulsemcp.com
+DOMAIN-SUFFIX,mcpfinder.dev
+DOMAIN-SUFFIX,findmcp.dev
+DOMAIN-SUFFIX,disco.dev
 
 # ------------------------------------------------------------------------------
 # 7. Generative Image, Video, 3D & Design Studios (多模态图像、视频、3D 与视觉生成平台)
@@ -553,6 +605,8 @@ DOMAIN-SUFFIX,livekit.io
 DOMAIN-SUFFIX,livekit.cloud
 DOMAIN-SUFFIX,daily.co
 DOMAIN-SUFFIX,pipecat.ai
+# Wispr Flow Download & Companion Domain
+DOMAIN-SUFFIX,wisprflow.com
 
 # ------------------------------------------------------------------------------
 # 9. AI Productivity, Translation, Notes, Meetings & Browser Wrappers (AI 办公、翻译与插件)

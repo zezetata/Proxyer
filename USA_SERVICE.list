@@ -4,7 +4,7 @@
 #              Streaming, Social, Cloud/SaaS, DevOps, Package Registries,
 #              Design, Productivity & Fintech) not in dedicated brand rule-sets.
 #              Each company includes main domains, shorteners, CDNs, APIs & auth.
-# UPDATED: 2026-12-11
+# UPDATED: 2026-12-12
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/USA_SERVICE.list,"🇺🇸 USA Service",extended-matching
 # ==============================================================================
@@ -156,6 +156,9 @@ DOMAIN-SUFFIX,rand.org
 DOMAIN-SUFFIX,cfr.org
 DOMAIN-SUFFIX,pewresearch.org
 DOMAIN-SUFFIX,newsdata.io
+# 2026 Top 100 News & Magazines
+DOMAIN-SUFFIX,newsbreak.com
+DOMAIN-SUFFIX,magzter.com
 
 # ------------------------------------------------------------------------------
 # 2. US Video, Music & Entertainment Streaming (美国顶级影视流媒体、院线与音乐平台)
@@ -259,6 +262,50 @@ DOMAIN-SUFFIX,trakt.tv
 DOMAIN-SUFFIX,thetvdb.com
 DOMAIN-SUFFIX,themoviedb.org
 DOMAIN-SUFFIX,tmdb.org
+# 2026 Top 100 US Streaming, Ticketing, Comics, Photo/Video & Audio
+DOMAIN-SUFFIX,live-video.net
+DOMAIN-SUFFIX,picsart.com
+DOMAIN-SUFFIX,vsco.co
+DOMAIN-SUFFIX,prequel.app
+DOMAIN-SUFFIX,shutterfly.com
+DOMAIN-SUFFIX,prisma-ai.com
+DOMAIN-SUFFIX,polarr.com
+DOMAIN-SUFFIX,darkroom.co
+DOMAIN-SUFFIX,cbsaavideo.com
+DOMAIN-SUFFIX,cbsivideo.com
+DOMAIN-SUFFIX,tubi.tv
+DOMAIN-SUFFIX,discoveryplus.com
+DOMAIN-SUFFIX,discoveryplus.co.uk
+DOMAIN-SUFFIX,disco-api.com
+DOMAIN-SUFFIX,dnitv.com
+DOMAIN-SUFFIX,starz.com
+DOMAIN-SUFFIX,sling.com
+DOMAIN-SUFFIX,fubo.tv
+DOMAIN-SUFFIX,vix.com
+DOMAIN-SUFFIX,shudder.com
+DOMAIN-SUFFIX,amcplus.com
+DOMAIN-SUFFIX,ticketmaster.com
+DOMAIN-SUFFIX,livenation.com
+DOMAIN-SUFFIX,seatgeek.com
+DOMAIN-SUFFIX,stubhub.com
+DOMAIN-SUFFIX,viagogo.com
+DOMAIN-SUFFIX,vividseats.com
+DOMAIN-SUFFIX,fandango.com
+DOMAIN-SUFFIX,axs.com
+DOMAIN-SUFFIX,gametime.co
+DOMAIN-SUFFIX,tickpick.com
+DOMAIN-SUFFIX,atomtickets.com
+DOMAIN-SUFFIX,viz.com
+DOMAIN-SUFFIX,globalcomix.com
+DOMAIN-SUFFIX,shazam.com
+DOMAIN-SUFFIX,tunein.com
+DOMAIN-SUFFIX,audacy.com
+DOMAIN-SUFFIX,audacyinc.com
+DOMAIN-SUFFIX,radio.com
+DOMAIN-SUFFIX,audiomack.com
+DOMAIN-SUFFIX,ultimate-guitar.com
+DOMAIN-SUFFIX,mu.se
+DOMAIN-SUFFIX,p-cdn.us
 
 # ------------------------------------------------------------------------------
 # 3. US Social Networks, Communities & Content Publishing (美国社交网络、社区与出版生态)
@@ -389,6 +436,27 @@ DOMAIN-SUFFIX,meetup.com
 DOMAIN-SUFFIX,eventbrite.com
 DOMAIN-SUFFIX,evbstatic.com
 DOMAIN-SUFFIX,lu.ma
+# 2026 Top 100 US Social, Messaging & Dating
+DOMAIN-SUFFIX,sc-corp.net
+DOMAIN-SUFFIX,snap-dev.net
+DOMAIN-SUFFIX,snapads.com
+DOMAIN-SUFFIX,feelinsonice.com
+DOMAIN-SUFFIX,addlive.io
+DOMAIN-SUFFIX,signal.tube
+DOMAIN-SUFFIX,redditblog.com
+DOMAIN-SUFFIX,bsky.chat
+DOMAIN-SUFFIX,txmblr.com
+DOMAIN-SUFFIX,life360.com
+DOMAIN-SUFFIX,groupme.com
+DOMAIN-SUFFIX,bumblexternalstatic.com
+DOMAIN-SUFFIX,grindr.com
+DOMAIN-SUFFIX,clapperapp.com
+DOMAIN-SUFFIX,rayatheapp.com
+DOMAIN-SUFFIX,coffeemeetsbagel.com
+DOMAIN-SUFFIX,hily.com
+DOMAIN-SUFFIX,boo.world
+DOMAIN-SUFFIX,pure.app
+DOMAIN-SUFFIX,partiful.com
 
 # ------------------------------------------------------------------------------
 # 4. Knowledge, Education, Portals, Browsers & Readers (百科、MOOC、门户、浏览器与阅读)
@@ -503,6 +571,32 @@ DOMAIN-SUFFIX,merriam-webster.com
 DOMAIN-SUFFIX,urbandictionary.com
 DOMAIN-SUFFIX,britannica.com
 DOMAIN-SUFFIX,ifixit.com
+# 2026 Top 100 US Books, Reference & Education
+DOMAIN-SUFFIX,libbyapp.com
+DOMAIN-SUFFIX,overdrive.com
+DOMAIN-SUFFIX,od-cdn.com
+DOMAIN-SUFFIX,everand.com
+DOMAIN-SUFFIX,bookshop.org
+DOMAIN-SUFFIX,cdn-mw.com
+DOMAIN-SUFFIX,bible.com
+DOMAIN-SUFFIX,youversion.com
+DOMAIN-SUFFIX,hallow.com
+DOMAIN-SUFFIX,pleco.com
+DOMAIN-SUFFIX,duolingo.com
+DOMAIN-SUFFIX,photomath.com
+DOMAIN-SUFFIX,rosettastone.com
+DOMAIN-SUFFIX,speak.com
+DOMAIN-SUFFIX,usespeak.com
+DOMAIN-SUFFIX,elsaspeak.com
+DOMAIN-SUFFIX,wolframalpha.com
+DOMAIN-SUFFIX,instructure.com
+DOMAIN-SUFFIX,blackboard.com
+DOMAIN-SUFFIX,anthology.com
+DOMAIN-SUFFIX,classdojo.com
+DOMAIN-SUFFIX,remind.com
+DOMAIN-SUFFIX,parentsquare.com
+DOMAIN-SUFFIX,schoology.com
+DOMAIN-SUFFIX,powerschool.com
 
 # ------------------------------------------------------------------------------
 # 5. Apple US-Locked Services & Podcasts (Apple 美区锁区播客与第三方播客托管引擎)
@@ -648,6 +742,25 @@ DOMAIN-SUFFIX,sendgrid.com
 DOMAIN-SUFFIX,sendgrid.net
 DOMAIN-SUFFIX,twilio.com
 DOMAIN-SUFFIX,twiliocdn.com
+# 2026 Top 100 US Productivity, Security, Design & Utilities
+DOMAIN-SUFFIX,gingerlabs.com
+DOMAIN-SUFFIX,flexibits.com
+DOMAIN-SUFFIX,adobesign.com
+DOMAIN-SUFFIX,webexapis.com
+DOMAIN-SUFFIX,ringcentral.com
+DOMAIN-SUFFIX,btwrdn.co
+DOMAIN-SUFFIX,btwrdn.com
+DOMAIN-SUFFIX,keepersecurity.com
+DOMAIN-SUFFIX,authy.com
+DOMAIN-SUFFIX,ente.com
+DOMAIN-SUFFIX,ente.io
+DOMAIN-SUFFIX,1passwordusercontent.com
+DOMAIN-SUFFIX,1infra.net
+DOMAIN-SUFFIX,concepts.app
+DOMAIN-SUFFIX,tophatch.com
+DOMAIN-SUFFIX,luma-touch.com
+DOMAIN-SUFFIX,parsec.app
+DOMAIN-SUFFIX,termius.com
 
 # ------------------------------------------------------------------------------
 # 7. US Cloud Native, DevOps, Package Registries, CDN & Security (云原生、包管理与 CDN)
@@ -1008,6 +1121,12 @@ DOMAIN-SUFFIX,fastspring.com
 DOMAIN-SUFFIX,chargebee.com
 DOMAIN-SUFFIX,recurly.com
 DOMAIN-SUFFIX,avo.app
+# 2026 US Cloud Security, DNS & Telecom Carriers
+DOMAIN-SUFFIX,orca.security
+DOMAIN-SUFFIX,nextdns.io
+DOMAIN-SUFFIX,t-mobile.com
+DOMAIN-SUFFIX,verizon.com
+DOMAIN-SUFFIX,att.com
 
 # ------------------------------------------------------------------------------
 # 8. US Gaming, E-Commerce, Fintech, Crypto & Remote Work (游戏平台、金融、美股与加密合规所)
@@ -1260,6 +1379,117 @@ DOMAIN-SUFFIX,remote.com
 DOMAIN-SUFFIX,toptal.com
 DOMAIN-SUFFIX,mercator.com
 DOMAIN-SUFFIX,turing.com
+# 2026 Top 100 US Fintech, Retail, Food Delivery, Travel, Local & Gaming
+DOMAIN-SUFFIX,usaa.com
+DOMAIN-SUFFIX,chime.com
+DOMAIN-SUFFIX,onepay.com
+DOMAIN-SUFFIX,sofi.com
+DOMAIN-SUFFIX,zellepay.com
+DOMAIN-SUFFIX,block.xyz
+DOMAIN-SUFFIX,creditkarma.com
+DOMAIN-SUFFIX,intuit.com
+DOMAIN-SUFFIX,rocketmoney.com
+DOMAIN-SUFFIX,monarchmoney.com
+DOMAIN-SUFFIX,ynab.com
+DOMAIN-SUFFIX,copilot.money
+DOMAIN-SUFFIX,dave.com
+DOMAIN-SUFFIX,hellobrigit.com
+DOMAIN-SUFFIX,moneylion.com
+DOMAIN-SUFFIX,affirm.com
+DOMAIN-SUFFIX,phantom.com
+DOMAIN-SUFFIX,remitly.com
+DOMAIN-SUFFIX,taptapsend.com
+DOMAIN-SUFFIX,samsclub.com
+DOMAIN-SUFFIX,homedepot.com
+DOMAIN-SUFFIX,lowes.com
+DOMAIN-SUFFIX,wayfair.com
+DOMAIN-SUFFIX,ulta.com
+DOMAIN-SUFFIX,macys.com
+DOMAIN-SUFFIX,bathandbodyworks.com
+DOMAIN-SUFFIX,quince.com
+DOMAIN-SUFFIX,whatnot.com
+DOMAIN-SUFFIX,poshmark.com
+DOMAIN-SUFFIX,offerup.com
+DOMAIN-SUFFIX,capitaloneshopping.com
+DOMAIN-SUFFIX,wikibuy.com
+DOMAIN-SUFFIX,fetch.com
+DOMAIN-SUFFIX,ibotta.com
+DOMAIN-SUFFIX,sayweee.com
+DOMAIN-SUFFIX,cdn4dd.com
+DOMAIN-SUFFIX,grubhub.com
+DOMAIN-SUFFIX,mcdonalds.com
+DOMAIN-SUFFIX,starbucks.com
+DOMAIN-SUFFIX,chick-fil-a.com
+DOMAIN-SUFFIX,chipotle.com
+DOMAIN-SUFFIX,dominos.com
+DOMAIN-SUFFIX,tacobell.com
+DOMAIN-SUFFIX,dunkindonuts.com
+DOMAIN-SUFFIX,wendys.com
+DOMAIN-SUFFIX,bk.com
+DOMAIN-SUFFIX,panerabread.com
+DOMAIN-SUFFIX,subway.com
+DOMAIN-SUFFIX,kfc.com
+DOMAIN-SUFFIX,pizzahut.com
+DOMAIN-SUFFIX,littlecaesars.com
+DOMAIN-SUFFIX,wingstop.com
+DOMAIN-SUFFIX,pandaexpress.com
+DOMAIN-SUFFIX,7brew.com
+DOMAIN-SUFFIX,dutchbros.com
+DOMAIN-SUFFIX,7-eleven.com
+DOMAIN-SUFFIX,toasttab.com
+DOMAIN-SUFFIX,opentable.com
+DOMAIN-SUFFIX,resy.com
+DOMAIN-SUFFIX,united.com
+DOMAIN-SUFFIX,delta.com
+DOMAIN-SUFFIX,aa.com
+DOMAIN-SUFFIX,southwest.com
+DOMAIN-SUFFIX,alaskaair.com
+DOMAIN-SUFFIX,flyfrontier.com
+DOMAIN-SUFFIX,jetblue.com
+DOMAIN-SUFFIX,trvl-media.com
+DOMAIN-SUFFIX,priceline.com
+DOMAIN-SUFFIX,marriott.com
+DOMAIN-SUFFIX,hilton.com
+DOMAIN-SUFFIX,hyatt.com
+DOMAIN-SUFFIX,turo.com
+DOMAIN-SUFFIX,enterprise.com
+DOMAIN-SUFFIX,amtrak.com
+DOMAIN-SUFFIX,flighty.com
+DOMAIN-SUFFIX,tripit.com
+DOMAIN-SUFFIX,wanderlog.com
+DOMAIN-SUFFIX,clearme.com
+DOMAIN-SUFFIX,indrive.com
+DOMAIN-SUFFIX,gasbuddy.com
+DOMAIN-SUFFIX,upside.com
+DOMAIN-SUFFIX,parkmobile.io
+DOMAIN-SUFFIX,spothero.com
+DOMAIN-SUFFIX,plugshare.com
+DOMAIN-SUFFIX,chargepoint.com
+DOMAIN-SUFFIX,electrifyamerica.com
+DOMAIN-SUFFIX,zillow.com
+DOMAIN-SUFFIX,zillowstatic.com
+DOMAIN-SUFFIX,redfin.com
+DOMAIN-SUFFIX,realtor.com
+DOMAIN-SUFFIX,apartments.com
+DOMAIN-SUFFIX,thumbtack.com
+DOMAIN-SUFFIX,taskrabbit.com
+DOMAIN-SUFFIX,riotcdn.net
+DOMAIN-SUFFIX,epicgamescdn.com
+DOMAIN-SUFFIX,innersloth.com
+DOMAIN-SUFFIX,scopely.com
+DOMAIN-SUFFIX,scopely.io
+DOMAIN-SUFFIX,withbuddies.com
+DOMAIN-SUFFIX,monopolygo.com
+DOMAIN-SUFFIX,nianticlabs.com
+DOMAIN-SUFFIX,nianticspatial.com
+DOMAIN-SUFFIX,pokemongolive.com
+DOMAIN-SUFFIX,zynga.com
+DOMAIN-SUFFIX,rbxcdn.net
+DOMAIN-SUFFIX,rbxinfra.com
+DOMAIN-SUFFIX,rblx.co
+DOMAIN-SUFFIX,rbx.com
+DOMAIN-SUFFIX,chess.com
+DOMAIN-SUFFIX,stardewvalley.net
 
 # ------------------------------------------------------------------------------
 # 9. NVIDIA, AMD, Intel, Qualcomm, Broadcom & Tesla (美国半导体芯片巨头与马斯克非 X 实体)
@@ -1304,3 +1534,87 @@ DOMAIN-SUFFIX,boringcompany.com
 # Infini.money Ruleset
 DOMAIN-SUFFIX,infini.money
 USER-AGENT,Infini*
+
+# ------------------------------------------------------------------------------
+# 10. US Health, Medical, Weather, Sports & Smart Home (美国健康医疗、气象、体育与智能家居)
+# ------------------------------------------------------------------------------
+# US Health & Fitness
+DOMAIN-SUFFIX,strava.com
+DOMAIN-SUFFIX,myfitnesspal.com
+DOMAIN-SUFFIX,loseit.com
+DOMAIN-SUFFIX,macrofactor.com
+DOMAIN-SUFFIX,macrofactorapp.com
+DOMAIN-SUFFIX,onepeloton.com
+DOMAIN-SUFFIX,alltrails.com
+DOMAIN-SUFFIX,whoop.com
+DOMAIN-SUFFIX,bevel.health
+DOMAIN-SUFFIX,calm.com
+DOMAIN-SUFFIX,headspace.com
+DOMAIN-SUFFIX,wakingup.com
+DOMAIN-SUFFIX,strong.app
+DOMAIN-SUFFIX,runna.com
+DOMAIN-SUFFIX,finchcare.com
+DOMAIN-SUFFIX,fitbod.me
+DOMAIN-SUFFIX,joinladder.com
+DOMAIN-SUFFIX,zwift.com
+# US Medical, Patient Portals & Telehealth
+DOMAIN-SUFFIX,mychart.org
+DOMAIN-SUFFIX,mychart.com
+DOMAIN-SUFFIX,epic.com
+DOMAIN-SUFFIX,epichosted.com
+DOMAIN-SUFFIX,mchrt.org
+DOMAIN-SUFFIX,mchrt.io
+DOMAIN-SUFFIX,goodrx.com
+DOMAIN-SUFFIX,cvs.com
+DOMAIN-SUFFIX,walgreens.com
+DOMAIN-SUFFIX,teladochealth.com
+DOMAIN-SUFFIX,hims.com
+DOMAIN-SUFFIX,ro.co
+DOMAIN-SUFFIX,dexcom.com
+DOMAIN-SUFFIX,freestyle.abbott
+DOMAIN-SUFFIX,freestyleprovider.abbott
+DOMAIN-SUFFIX,libreview.com
+DOMAIN-SUFFIX,librelinkup.com
+DOMAIN-SUFFIX,freestylelibre.us
+DOMAIN-SUFFIX,zocdoc.com
+DOMAIN-SUFFIX,resmed.com
+DOMAIN-SUFFIX,simplepractice.com
+DOMAIN-SUFFIX,simplepractice.website
+DOMAIN-SUFFIX,healow.com
+DOMAIN-SUFFIX,questdiagnostics.com
+DOMAIN-SUFFIX,mydocbill.com
+DOMAIN-SUFFIX,athenahealth.com
+# US Weather & Aviation Radar
+DOMAIN-SUFFIX,weather.com
+DOMAIN-SUFFIX,accuweather.com
+DOMAIN-SUFFIX,meetcarrot.com
+DOMAIN-SUFFIX,windy.app
+DOMAIN-SUFFIX,dtn.com
+DOMAIN-SUFFIX,radarscope.app
+DOMAIN-SUFFIX,myradar.com
+DOMAIN-SUFFIX,foreflight.com
+# US Sports, Leagues & Fantasy
+DOMAIN-SUFFIX,sleeper.com
+DOMAIN-SUFFIX,sleepercdn.com
+DOMAIN-SUFFIX,draftkings.com
+DOMAIN-SUFFIX,fanduel.com
+DOMAIN-SUFFIX,prizepicks.com
+DOMAIN-SUFFIX,underdogsports.com
+DOMAIN-SUFFIX,underdogexchange.com
+DOMAIN-SUFFIX,nba.com
+DOMAIN-SUFFIX,nfl.com
+DOMAIN-SUFFIX,mlb.com
+DOMAIN-SUFFIX,cbssports.com
+DOMAIN-SUFFIX,onxmaps.com
+# US Smart Home, Pets & Local Lifestyle
+DOMAIN-SUFFIX,wyze.com
+DOMAIN-SUFFIX,arlo.com
+DOMAIN-SUFFIX,myq.com
+DOMAIN-SUFFIX,tapo.com
+DOMAIN-SUFFIX,tp-link.com
+DOMAIN-SUFFIX,vagaro.com
+DOMAIN-SUFFIX,rover.com
+DOMAIN-SUFFIX,chewy.com
+DOMAIN-SUFFIX,tuyaus.com
+DOMAIN-SUFFIX,eufy.com
+DOMAIN-SUFFIX,govee.com

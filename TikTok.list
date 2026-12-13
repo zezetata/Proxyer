@@ -3,7 +3,7 @@
 # DESCRIPTION: Covers TikTok Web/App, USDS/Oracle Enclave, Video/Live CDNs,
 #              CapCut, Lemon8, TikTok Shop/Ads, Coze/Trae Overseas & ASNs.
 #              Strictly excludes domestic Douyin (.cn / amemv.com / snssdk.com).
-# UPDATED: 2026-12-11
+# UPDATED: 2026-12-12
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,TikTok.list,TikTok,extended-matching
 # ==============================================================================
@@ -104,6 +104,8 @@ DOMAIN-SUFFIX,cici.com
 DOMAIN-SUFFIX,dola.com
 DOMAIN-SUFFIX,gauth.com
 DOMAIN-SUFFIX,larkoffice.com
+# Gauth US Endpoint
+DOMAIN-SUFFIX,gauth-us.com
 
 # ------------------------------------------------------------------------------
 # 7. Process & Client User-Agent Rules (iOS / macOS / 客户端进程与 UA 精确识别)

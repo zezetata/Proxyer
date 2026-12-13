@@ -5,7 +5,7 @@
 #              streaming, gaming, domestic AI/LLMs, direct mirrors & PT sites.
 #              Note: Since DOMAIN-SUFFIX,cn is declared in Section 1, redundant
 #              *.cn / *.com.cn entries are omitted to maximize Surge efficiency.
-# UPDATED: 2026-12-11
+# UPDATED: 2026-12-12
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/China.list,DIRECT
 # ==============================================================================
@@ -471,6 +471,10 @@ DOMAIN-SUFFIX,seres.com
 DOMAIN-SUFFIX,xiaopeng.com
 DOMAIN-SUFFIX,xpeng.com
 DOMAIN-SUFFIX,zeekrlife.com
+# Domestic Smart Home & Hardware (Tuya / Anker / Roborock)
+DOMAIN-SUFFIX,tuya.com
+DOMAIN-SUFFIX,anker.com
+DOMAIN-SUFFIX,roborock.com
 
 # ------------------------------------------------------------------------------
 # 7. E-Commerce, Retail, Lifestyle & Local Services (京东、美团、拼多多、唯品会与本地生活)
@@ -619,6 +623,8 @@ DOMAIN-SUFFIX,xueqiu.com
 DOMAIN-SUFFIX,yiche.com
 DOMAIN-SUFFIX,zdmimg.com
 DOMAIN-SUFFIX,zealer.com
+# Meitu
+DOMAIN-SUFFIX,meitu.com
 
 # ------------------------------------------------------------------------------
 # 9. Travel, Aviation, Logistics & Mobility (携程、滴滴、顺丰、航司酒店与飞客茶馆)
