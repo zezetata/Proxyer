@@ -2,7 +2,7 @@
 # NAME: Telegram Complete Ecosystem Rule-Set (Telegram.list)
 # DESCRIPTION: Covers Telegram Core, MTProto Data Centers (DC1-DC5), Web/Clients,
 #              Media CDNs, Telegraph, Fragment/TON Ecosystem, Processes & ASNs.
-# UPDATED: 2026-12-11
+# UPDATED: 2026-12-14
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/Telegram.list,"✈️ Telegram",extended-matching
 # ==============================================================================
@@ -85,10 +85,8 @@ PROCESS-NAME,AyuGram
 # BEGIN AUTO-SYNC:TELEGRAM_OFFICIAL_CIDRS
 IP-CIDR,91.105.192.0/23,no-resolve
 IP-CIDR,91.108.4.0/22,no-resolve
-IP-CIDR,91.108.8.0/22,no-resolve
-IP-CIDR,91.108.12.0/22,no-resolve
-IP-CIDR,91.108.16.0/22,no-resolve
-IP-CIDR,91.108.20.0/22,no-resolve
+IP-CIDR,91.108.8.0/21,no-resolve
+IP-CIDR,91.108.16.0/21,no-resolve
 IP-CIDR,91.108.56.0/22,no-resolve
 IP-CIDR,149.154.160.0/20,no-resolve
 IP-CIDR,185.76.151.0/24,no-resolve
