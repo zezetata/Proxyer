@@ -2,7 +2,7 @@
 # NAME: Google All-in-One Complete Rule-Set (Google.list)
 # DESCRIPTION: All Google Services, Registry TLDs, AI/Gemini, YouTube, GCP,
 #              Firebase, Android/FCM, DNS, ASN & QUIC Optimization in ONE file.
-# UPDATED: 2026-12-11
+# UPDATED: 2026-12-23
 #
 # HOW TO USE IN SURGE (Surge.conf):
 #   [Rule]
@@ -29,6 +29,7 @@ DOMAIN-SUFFIX,hangout
 # 2. Google Registry Public TLDs - Google Official Domains (公共后缀中的 Google 官方自用域名)
 # 注：.dev / .app / .page / .new / .ing 对外开放注册，不可全后缀拦截，此处精准收录 Google 官方持有的域名
 # 注：*.google 域名已由第 1 节 DOMAIN-SUFFIX,google 覆盖，此处不再重复列举
+# ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,g.page
 DOMAIN-SUFFIX,chromeos.dev
 DOMAIN,doc.new
@@ -37,7 +38,6 @@ DOMAIN,slide.new
 DOMAIN,form.new
 DOMAIN,site.new
 DOMAIN,meeting.new
-# ------------------------------------------------------------------------------
 DOMAIN,domains.app
 DOMAIN-SUFFIX,google.dev
 DOMAIN-SUFFIX,flutter.dev

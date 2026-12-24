@@ -2,7 +2,7 @@
 # NAME: Microsoft Complete Ecosystem Rule-Set (Microsoft.list)
 # DESCRIPTION: Covers Microsoft Core, Copilot/AI, Microsoft 365 (Office/OneDrive/
 #              Teams/Outlook), Azure, GitHub/VSCode/DevTools, Xbox, LinkedIn & ASN.
-# UPDATED: 2026-12-12
+# UPDATED: 2026-12-23
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,Microsoft.list,Microsoft,extended-matching
 # ==============================================================================
@@ -25,10 +25,10 @@ DOMAIN-SUFFIX,xbox
 # 2. Microsoft Copilot & AI Ecosystem (Copilot、Designer 与微软 AI 助手生态)
 # 注：Copilot 对中国大陆及香港 IP 严格锁区，若合并使用请确保策略组指向美/日/新节点，
 #     或在主配置中将以下几条 AI 域名优先指向你的 AI 策略组。
+# ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,copilot.ai
 DOMAIN-SUFFIX,copilot.com
 DOMAIN-SUFFIX,microsoft.ai
-# ------------------------------------------------------------------------------
 DOMAIN-SUFFIX,bingapis.com
 
 # ------------------------------------------------------------------------------

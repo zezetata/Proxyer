@@ -7,7 +7,7 @@
 #              Strictly excludes China Mainland AI (in China.list) and dedicated
 #              brand lists (Google, OpenAI, Anthropic, Meta, Microsoft, Amazon,
 #              X/xAI/Grok/Cursor & HuggingFace).
-# UPDATED: 2026-12-12
+# UPDATED: 2026-12-23
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/AGI.list,"💥 AGI",extended-matching
 # ==============================================================================
@@ -221,6 +221,7 @@ DOMAIN-SUFFIX,mobilerun.ai
 DOMAIN-SUFFIX,minitap.ai
 DOMAIN-SUFFIX,anchorbrowser.io
 DOMAIN-SUFFIX,airtop.ai
+DOMAIN-SUFFIX,cua.ai
 
 # ------------------------------------------------------------------------------
 # 4. Multi-Model Chat Hubs, Clients & AI Roleplay (多模型聚合前端、桌面客户端与角色扮演)
@@ -266,11 +267,13 @@ DOMAIN-SUFFIX,folk.com
 DOMAIN-SUFFIX,poke.com
 DOMAIN-SUFFIX,wajo.ai
 DOMAIN-SUFFIX,simular.ai
+DOMAIN-SUFFIX,hermesagent.com
 
 # ------------------------------------------------------------------------------
 # 5. AI Coding IDEs, Autonomous Agents & Full-Stack Builders (AI 编程 IDE 与全栈应用生成)
 # 注：Cursor 已归入 X.list，GitHub Copilot 已归入 Microsoft.list，Kiro 已归入 Amazon.list
-# 2026 Parallel ADEs & Coding Agent Control Planes (Orca IDE, Paradev, Emdash, Factory, Roomote)
+# ------------------------------------------------------------------------------
+# > 2026 Parallel ADEs & Coding Agent Control Planes (Orca IDE, Paradev, Emdash, Factory, Roomote, Tesseract, Qoder)
 DOMAIN-SUFFIX,orca.dev
 DOMAIN-SUFFIX,paradev.com
 DOMAIN-SUFFIX,superset.sh
@@ -290,7 +293,8 @@ DOMAIN-SUFFIX,cognition.com
 DOMAIN-SUFFIX,roomote.dev
 DOMAIN-SUFFIX,goose-docs.ai
 DOMAIN-SUFFIX,vybe.build
-# ------------------------------------------------------------------------------
+DOMAIN-SUFFIX,tesseract.dev
+DOMAIN-SUFFIX,qoder.com
 # > Windsurf & Codeium (Exafunction 旗下 Agentic IDE 与代码补全全栈)
 PROCESS-NAME,Windsurf
 PROCESS-NAME,Windsurf Helper
