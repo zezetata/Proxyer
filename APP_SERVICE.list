@@ -6,7 +6,7 @@
 #              dedicated CDNs, static assets, APIs, auth & media streaming domains.
 #              Strictly excludes US services (in USA_SERVICE.list), China domestic
 #              services (in China.list), AI services (in AGI.list) & brand lists.
-# UPDATED: 2026-12-12
+# UPDATED: 2026-12-27
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/APP_SERVICE.list,"🌀 Automatic",extended-matching
 # ==============================================================================
@@ -749,13 +749,11 @@ DOMAIN-SUFFIX,kkday.com
 DOMAIN-SUFFIX,skyscanner.com
 DOMAIN-SUFFIX,skyscanner.net
 
-# > Freelancer, Fiverr & Wise (澳洲/以色列全球自由职业平台与英国跨境汇款)
+# > Freelancer, Fiverr & European Fintech (澳洲/以色列全球自由职业平台与欧洲金融科技)
 DOMAIN-SUFFIX,freelancer.com
 DOMAIN-SUFFIX,f-cdn.com
 DOMAIN-SUFFIX,fiverr.com
 DOMAIN-SUFFIX,fiverrcdn.com
-DOMAIN-SUFFIX,wise.com
-DOMAIN-SUFFIX,transferwise.com
 DOMAIN-SUFFIX,revolut.com
 DOMAIN-SUFFIX,n26.com
 DOMAIN-SUFFIX,monzo.com

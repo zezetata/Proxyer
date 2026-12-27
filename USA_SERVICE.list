@@ -4,7 +4,7 @@
 #              Streaming, Social, Cloud/SaaS, DevOps, Package Registries,
 #              Design, Productivity & Fintech) not in dedicated brand rule-sets.
 #              Each company includes main domains, shorteners, CDNs, APIs & auth.
-# UPDATED: 2026-12-12
+# UPDATED: 2026-12-27
 # USAGE IN SURGE (Surge.conf):
 #   RULE-SET,https://raw.githubusercontent.com/zezetata/Proxyer/master/USA_SERVICE.list,"🇺🇸 USA Service",extended-matching
 # ==============================================================================
@@ -1399,6 +1399,8 @@ DOMAIN-SUFFIX,affirm.com
 DOMAIN-SUFFIX,phantom.com
 DOMAIN-SUFFIX,remitly.com
 DOMAIN-SUFFIX,taptapsend.com
+DOMAIN-SUFFIX,wise.com
+DOMAIN-SUFFIX,transferwise.com
 DOMAIN-SUFFIX,samsclub.com
 DOMAIN-SUFFIX,homedepot.com
 DOMAIN-SUFFIX,lowes.com
